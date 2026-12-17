@@ -38,8 +38,7 @@ A complete, synthesizable **low-latency trading datapath** written in SystemVeri
 ## Architecture
 
 <img src="IMAGES/8.png" alt="Detailed QUANT_RTL architecture: ingress, MoldUDP64 recovery, ITCH decode, L3/L2/L1 order book, strategy, risk, OUCH/SoupBinTCP egress, DMA capture/replay and AXI4-Lite control plane">
-<br><em>Figure 1. Detailed architecture. Boxes are colour-coded by clock domain. Numbered badges follow the main datapath; <b>R</b> marks the recovery path, <b>D</b> the capture/replay path and <b>K</b> the control plane. <b>C</b> / <b>S</b> tags show which blocks read configuration from, or report status to, the CSR block. A vector version is available as <a href="IMAGES/8.svg"><code>IMAGES/8.svg</code></a>.</em>
-
+<br><em>Figure 1. Detailed architecture. Boxes are colour-coded by clock domain. Numbered badges follow the main datapath; <b>R</b> marks the recovery path, <b>D</b> the capture/replay path and <b>K</b> the control plane. <b>C</b> / <b>S</b> tags show which blocks read configuration from, or report status to, the CSR block. 
 ### Reading the figure
 
 The design is split into four groups:
