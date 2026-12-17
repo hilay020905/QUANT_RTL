@@ -145,10 +145,6 @@ Open VIVADO/work/gui/gui.xpr (Vivado 2024.2), then run Synthesis → Implementat
 ```bash
 vivado -mode batch -source SCRIPTS/synth.tcl
 ```
-Runs out-of-context synthesis for xczu7ev-ffvc1156-2-e, then opt / place / phys_opt / route, and writes utilization and CDC reports plus checkpoints to work/synth/. The design is synthesized out-of-context because TOP's buses are internal to an SoC rather than package pins; no bitstream is produced.
-
-### What the testbench covers (SIM/TB.SV)
-A single end-to-end scenario: AXI-Lite configuration → SoupBinTCP login → ITCH system/directory/add messages build the book → strategy quotes → simulated execution (fill) → better bid → replace and cancel → delete → sequence gap → retransmitted recovery → re-arm → day restart → frame capture to DDR and replay. It prints the book, inventory, flags, order and reject counters, MAC-TX retransmit requests (with IPv4 checksum verification), and outbound OUCH messages at each step.
 
 ## Implementation results
 
@@ -156,14 +152,14 @@ Target: XCZU7EV-FFVC1156-2-E, Vivado 2024.2.
 
 ### Utilization (post-synthesis)
 
-<img src="IMAGES/1.png" width="420" alt="Utilization graph">
-<img src="IMAGES/2.png" width="420" alt="Utilization table">
+<img src="IMAGES/1.png"  alt="Utilization graph">
+<img src="IMAGES/2.png"  alt="Utilization table">
 
 ### Power (Vivado estimate)
 
 Total on-chip power ≈ 1.17 W: dynamic 0.577 W (49 %) and device static 0.595 W (51 %). BRAM is the largest dynamic consumer (0.183 W), then signals (0.110 W), MMCM (0.098 W), clocks (0.091 W) and logic (0.089 W).
 
-<img src="IMAGES/4.png" width="380" alt="On-chip power breakdown">
+<img src="IMAGES/4.png" alt="On-chip power breakdown">
 
 ### Placement
 
