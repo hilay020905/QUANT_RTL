@@ -102,23 +102,8 @@ QUANT_RTL/
 │   ├── synth.tcl        # Batch synthesis + implementation flow
 │   └── timing.xdc       # Clock definitions and clock groups
 ├── VIVADO/              # Vivado GUI project (work/gui/gui.xpr) with its own RTL/SIM/SCRIPTS copy
-└── IMAGES/              # Figures used in this README (1.png … 8.png, 8.svg)
+└── IMAGES/              # Figures used in this README
 ```
-
-> Compile order matters: packages (TOP_PKG, ITCH_PKG, STRATEGY_PKG, OUCH_PKG) first, then interfaces, then everything else. SCRIPTS/FILES.sh and SCRIPTS/files.tcl already encode this.
-
-### Image index
-
-| File | Content |
-|---|---|
-| IMAGES/1.png | Resource utilization, graph view |
-| IMAGES/2.png | Resource utilization, table view |
-| IMAGES/3.png | ZCU104 board |
-| IMAGES/4.png | On-chip power breakdown |
-| IMAGES/5.png | Device view of the placed design |
-| IMAGES/6.png | Netlist schematic |
-| IMAGES/7.png | Dataflow schematic |
-| IMAGES/8.png, IMAGES/8.svg | Detailed architecture figure (Figure 1) |
 
 ## Clock domains
 
@@ -144,13 +129,7 @@ Byte address = register index × 4.
 
 Control register 0 bits: global_en, trading_en, estop, strategy_en, allow_short, capture_en, replay_mode, tcp_en, promiscuous. Other registers hold risk limits, the instrument (stock locate and symbol), base price, MAC/IP/port settings, SoupBinTCP credentials, DMA base addresses and the first UserRefNum. Status register 15 reads 0x51540001 as an ID/version word.
 
-## Risk and safety
 
-- E-stop is asserted out of reset (cfg[0] = 0x4): nothing trades until software clears it and enables trading.
-- Orders pass a two-stage check (quantity, position, notional, price collar, short sale). A kill or inhibit that arrives after the check still blocks the order.
-- Trading is inhibited on: feed gap or recovery in progress, no SoupBinTCP login, session fault, order-manager error, protocol error, or replay mode.
-- A malformed ITCH message latches a fatal flag, because the book can no longer be trusted until a day restart.
-- Day restart is only honoured while trading is disabled.
 
 ## Build and simulate
 
