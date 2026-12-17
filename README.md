@@ -16,7 +16,13 @@ A synthesizable **low-latency trading datapath in SystemVerilog** for the **Zynq
 
 <div align="center">
 
-**[Features](#features)** • **[Architecture](#architecture)** • **[Layout](#repository-layout)** • **[Clocks](#clock-domains)** • **[Control](#control-plane-axi4-lite)** • **[Build](#build-and-simulate)** • **[Results](#implementation-results)**
+**[Features](#features)** 
+**[Architecture](#architecture)** 
+**[Layout](#repository-layout)** 
+**[Clocks](#clock-domains)** 
+**[Control](#control-plane-axi4-lite)** 
+**[Build](#build-and-simulate)** 
+**[Results](#implementation-results)**
 
 </div>
 
