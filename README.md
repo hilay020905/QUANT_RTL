@@ -79,7 +79,7 @@ Clock and reset generation (CLOCK_RESET_MANAGER, RESET_SYNC, CLOCK_ENABLE, PULSE
 ### Elaborated design views
 
 <img src="IMAGES/7.png" alt="Dataflow schematic of the top-level design">
-<br>Figure 2. Vivado dataflow schematic of the top-level module hierarchy.
+Figure 2. Vivado dataflow schematic of the top-level module hierarchy.
 
 <img src="IMAGES/6.png" alt="Netlist schematic">
 <br>Figure 3. Vivado netlist schematic (56 cells, 402 I/O ports, 5750 nets).
