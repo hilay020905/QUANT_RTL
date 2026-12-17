@@ -3,18 +3,12 @@
 # QUANT RTL FPGA
 ## Market Data to Order Pipeline in SystemVerilog
 
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1f6feb?style=for-the-badge)
-![Vivado 2024.2](https://img.shields.io/badge/Vivado-2024.2-e8590c?style=for-the-badge)
-![ZCU104](https://img.shields.io/badge/Board-ZCU104-2ea043?style=for-the-badge)
-![ITCH 5.0](https://img.shields.io/badge/ITCH-5.0-8250df?style=for-the-badge)
-![OUCH 5.0](https://img.shields.io/badge/OUCH-5.0-bf3989?style=for-the-badge)
-
 </div>
 
-A synthesizable low-latency trading datapath in SystemVerilog for the Zynq UltraScale+ XCZU7EV (ZCU104). It takes Nasdaq ITCH 5.0 over MoldUDP64, keeps a full order book in hardware, applies a strategy and pre-trade risk gate, and sends OUCH 5.0 orders over SoupBinTCP, with no CPU in the data path.
+A synthesizable **low-latency trading datapath in SystemVerilog** for the **Zynq UltraScale+ XCZU7EV** (ZCU104). It takes Nasdaq ITCH 5.0 over MoldUDP64, keeps a full order book in hardware, applies a strategy and pre-trade risk gate, and sends OUCH 5.0 orders over SoupBinTCP, with no CPU in the data path.
 
 <div align="center">
-<img src="IMAGES/3.png" alt="Xilinx ZCU104 evaluation board (XCZU7EV)" width="360">
+<img src="IMAGES/3.png" alt="Xilinx ZCU104 evaluation board (XCZU7EV)" >
 <br><sub>Target board: ZCU104 (XCZU7EV-FFVC1156-2-E)</sub>
 </div>
 
