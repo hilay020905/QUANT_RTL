@@ -101,21 +101,38 @@ A synthesizable **low-latency trading datapath in SystemVerilog** for the **Zynq
 
 ```
 QUANT_RTL/
-├── RTL/                 # All SystemVerilog sources, grouped by function
-│   ├── TOP/  ETHERNET/  MOLDUDP/  ITCH/  ORDER_BOOK/  STRATEGY/
-│   ├── RISK/  OUCH/  NETWORK_TX/  DMA/  MEMORY/  CONTROL/
-│   ├── FIFO/  UTILITIES/  INTERFACES/
+│
+├── RTL/                      # All SystemVerilog sources, grouped by function
+│   ├── TOP/
+│   ├── ETHERNET/
+│   ├── MOLDUDP/
+│   ├── ITCH/
+│   ├── ORDER_BOOK/
+│   ├── STRATEGY/
+│   ├── RISK/
+│   ├── OUCH/
+│   ├── NETWORK_TX/
+│   ├── DMA/
+│   ├── MEMORY/
+│   ├── CONTROL/
+│   ├── FIFO/
+│   ├── UTILITIES/
+│   └── INTERFACES/
+│
 ├── SIM/
-│   └── TB.SV            # End-to-end smoke test
+│   └── TB.SV                 # End-to-end smoke test
+│
 ├── SCRIPTS/
-│   ├── files.tcl        # Vivado compile order
-│   ├── FILES.sh         # Shell compile order (packages → interfaces → rest)
-│   ├── run_verilator.sh # Verilator simulation
-│   ├── sim.tcl          # Vivado simulation
-│   ├── synth.tcl        # Batch synthesis + implementation flow
-│   └── timing.xdc       # Clock definitions and clock groups
-├── VIVADO/              # Vivado GUI project (work/gui/gui.xpr) with its own RTL/SIM/SCRIPTS copy
-└── IMAGES/              # Figures used in this README
+│   ├── files.tcl             # Vivado compile order
+│   ├── FILES.sh              # Shell compile order (packages → interfaces → rest)
+│   ├── run_verilator.sh      # Verilator simulation
+│   ├── sim.tcl               # Vivado simulation
+│   ├── synth.tcl             # Batch synthesis + implementation flow
+│   └── timing.xdc            # Clock definitions and clock groups
+│
+├── VIVADO/                   # Vivado GUI project (work/gui/gui.xpr) with its own RTL/SIM/SCRIPTS copy
+│
+└── IMAGES/                   # Figures used in this README
 ```
 
 ---
