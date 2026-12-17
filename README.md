@@ -3,7 +3,7 @@
 
 A complete, synthesizable low-latency trading datapath written in SystemVerilog and implemented in Vivado for the AMD/Xilinx Zynq UltraScale+ XCZU7EV (ZCU104 board). It takes raw Ethernet frames carrying Nasdaq ITCH 5.0 market data over MoldUDP64, maintains a full order book in hardware, runs a strategy through a pre-trade risk gate, and emits OUCH 5.0 orders over SoupBinTCP, all in one FPGA design with no CPU in the data path.
 
-<img src="IMAGES/3.png" width="480" alt="Xilinx ZCU104 evaluation board (XCZU7EV)">
+<img src="IMAGES/3.png"  alt="Xilinx ZCU104 evaluation board (XCZU7EV)">
 <br>Target board: ZCU104 (XCZU7EV-FFVC1156-2-E)
 
 ---
@@ -74,7 +74,7 @@ A complete, synthesizable low-latency trading datapath written in SystemVerilog 
 | D3 | MEMORY_INTERFACE_CONTROLLER, MEMORY_INTERFACE, DDR4_CONTROLLER_WRAPPER | AXI4 master (64-bit) toward DDR4 |
 | K1–K3 | AXI_LITE_SLAVE, CSR_REGISTERS, INTERRUPT_CONTROLLER | Software control plane |
 
-Clock and reset generation (CLOCK_RESET_MANAGER, RESET_SYNC, CLOCK_ENABLE, PULSE_SYNC) is shown in the top row of group (b).
+Clock and reset generation (CLOCK_RESET_MANAGER, RESET_SYNC, CLOCK_ENABLE, PULSE_SYNC) is shown.
 
 ### Elaborated design views
 
