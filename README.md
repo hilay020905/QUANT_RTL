@@ -14,8 +14,6 @@ A synthesizable **low-latency trading datapath in SystemVerilog** for the **Zynq
 
 ---
 
-<div align="center">
-
 **[Features](#features)** 
 **[Architecture](#architecture)** 
 **[Layout](#repository-layout)** 
@@ -24,7 +22,6 @@ A synthesizable **low-latency trading datapath in SystemVerilog** for the **Zynq
 **[Build](#build-and-simulate)** 
 **[Results](#implementation-results)**
 
-</div>
 
 ---
 
