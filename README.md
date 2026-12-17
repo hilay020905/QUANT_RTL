@@ -41,16 +41,6 @@ A complete, synthesizable low-latency trading datapath written in SystemVerilog 
 <img src="IMAGES/8.png" alt="Detailed QUANT_RTL architecture: ingress, MoldUDP64 recovery, ITCH decode, L3/L2/L1 order book, strategy, risk, OUCH/SoupBinTCP egress, DMA capture/replay and AXI4-Lite control plane">
 <br>Figure 1. QUANT RTL architecture.
 
-
-### Reading the figure
-
-The design is split into four groups:
-
-- (a) Ethernet ingress, MoldUDP64 sequencing and recovery: frames enter from the MAC, cross into the core clock domain through an async FIFO, are held in a store-and-forward buffer, and are parsed down to MoldUDP64 messages. A parallel path detects sequence gaps and sends retransmission requests back out the MAC TX side.
-- (b) Clocking, ITCH decoding and hardware order book: messages are framed and decoded into book events, which update the L3 → L2 → L1 order book. The book publishes a consistent top-of-book snapshot only after the update chain has drained.
-- (c) Strategy, pre-trade risk and order entry: the snapshot feeds the feature engine and strategy. Every proposed quote passes the risk manager before the order manager and OUCH/SoupBinTCP transmitter send it to the external TCP stack. Execution responses flow back as fills and inventory.
-- (d) Control plane and frame capture / replay: software configures and monitors everything over AXI4-Lite. A passive tap copies live frames to DDR through the DMA engine, and recorded frames can be replayed into the pipeline.
-
 ### Stage key
 
 | # | Module(s) | Function |
