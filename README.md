@@ -2,10 +2,8 @@
 
 A complete, synthesizable **low-latency trading datapath** written in SystemVerilog and implemented in Vivado for the **AMD/Xilinx Zynq UltraScale+ XCZU7EV** (ZCU104 board). It takes raw Ethernet frames carrying **Nasdaq ITCH 5.0** market data over **MoldUDP64**, maintains a full **order book in hardware**, runs a strategy through a **pre-trade risk gate**, and emits **OUCH 5.0** orders over **SoupBinTCP**, all in one FPGA design with no CPU in the data path.
 
-<p align="center">
-  <img src="IMAGES/3.png" width="480" alt="Xilinx ZCU104 evaluation board (XCZU7EV)">
-  <br><em>Target board: ZCU104 (XCZU7EV-FFVC1156-2-E)</em>
-</p>
+<img src="IMAGES/3.png" width="480" alt="Xilinx ZCU104 evaluation board (XCZU7EV)">
+<br><em>Target board: ZCU104 (XCZU7EV-FFVC1156-2-E)</em>
 
 ---
 
@@ -39,10 +37,8 @@ A complete, synthesizable **low-latency trading datapath** written in SystemVeri
 
 ## Architecture
 
-<p align="center">
-  <img src="IMAGES/8.png" alt="Detailed QUANT_RTL architecture: ingress, MoldUDP64 recovery, ITCH decode, L3/L2/L1 order book, strategy, risk, OUCH/SoupBinTCP egress, DMA capture/replay and AXI4-Lite control plane">
-  <br><em>Figure 1. Detailed architecture. Boxes are colour-coded by clock domain. Numbered badges follow the main datapath; <b>R</b> marks the recovery path, <b>D</b> the capture/replay path and <b>K</b> the control plane. <b>C</b> / <b>S</b> tags show which blocks read configuration from, or report status to, the CSR block. A vector version is available as <a href="IMAGES/8.svg"><code>IMAGES/8.svg</code></a>.</em>
-</p>
+<img src="IMAGES/8.png" alt="Detailed QUANT_RTL architecture: ingress, MoldUDP64 recovery, ITCH decode, L3/L2/L1 order book, strategy, risk, OUCH/SoupBinTCP egress, DMA capture/replay and AXI4-Lite control plane">
+<br><em>Figure 1. Detailed architecture. Boxes are colour-coded by clock domain. Numbered badges follow the main datapath; <b>R</b> marks the recovery path, <b>D</b> the capture/replay path and <b>K</b> the control plane. <b>C</b> / <b>S</b> tags show which blocks read configuration from, or report status to, the CSR block. A vector version is available as <a href="IMAGES/8.svg"><code>IMAGES/8.svg</code></a>.</em>
 
 ### Reading the figure
 
@@ -90,15 +86,11 @@ Clock and reset generation (`CLOCK_RESET_MANAGER`, `RESET_SYNC`, `CLOCK_ENABLE`,
 
 ### Elaborated design views
 
-<p align="center">
-  <img src="IMAGES/7.png" alt="Dataflow schematic of the top-level design">
-  <br><em>Figure 2. Vivado dataflow schematic of the top-level module hierarchy.</em>
-</p>
+<img src="IMAGES/7.png" alt="Dataflow schematic of the top-level design">
+<br><em>Figure 2. Vivado dataflow schematic of the top-level module hierarchy.</em>
 
-<p align="center">
-  <img src="IMAGES/6.png" alt="Netlist schematic">
-  <br><em>Figure 3. Vivado netlist schematic (56 cells, 402 I/O ports, 5750 nets).</em>
-</p>
+<img src="IMAGES/6.png" alt="Netlist schematic">
+<br><em>Figure 3. Vivado netlist schematic (56 cells, 402 I/O ports, 5750 nets).</em>
 
 ## Repository layout
 
@@ -193,45 +185,16 @@ Target: **XCZU7EV-FFVC1156-2-E**, Vivado 2024.2.
 
 ### Utilization (post-synthesis)
 
-| Resource | Used | Available | Util. |
-|---|---:|---:|---:|
-| LUT | 19,236 | 230,400 | 8.35 % |
-| LUTRAM | 5,768 | 101,760 | 5.67 % |
-| FF | 11,043 | 460,800 | 2.40 % |
-| BRAM | 57 | 312 | 18.27 % |
-| DSP | 13 | 1,728 | 0.75 % |
-| MMCM | 1 | 8 | 12.50 % |
-
-<p align="center">
-  <img src="IMAGES/1.png" width="420" alt="Utilization graph">
-  <img src="IMAGES/2.png" width="420" alt="Utilization table">
-</p>
+<img src="IMAGES/1.png" width="420" alt="Utilization graph">
+<img src="IMAGES/2.png" width="420" alt="Utilization table">
 
 ### Power (Vivado estimate)
 
 Total on-chip power ≈ **1.17 W**: dynamic 0.577 W (49 %) and device static 0.595 W (51 %). BRAM is the largest dynamic consumer (0.183 W), then signals (0.110 W), MMCM (0.098 W), clocks (0.091 W) and logic (0.089 W).
 
-<p align="center">
-  <img src="IMAGES/4.png" width="380" alt="On-chip power breakdown">
-</p>
+<img src="IMAGES/4.png" width="380" alt="On-chip power breakdown">
 
 ### Placement
 
-<p align="center">
-  <img src="IMAGES/5.png" alt="Device view of the placed design">
-  <br><em>Placed design on the XCZU7EV device view. The design occupies a compact region of the fabric, leaving the rest free for expansion.</em>
-</p>
-
-## Design notes and limitations
-
-- **TCP/IP is not implemented.** The design exposes a byte-stream boundary (`tcp_*`) for an external TCP stack, either PS software or a hardened offload engine.
-- **The strategy is a placeholder.** `STRATEGY_ENGINE` quotes a fixed offset behind the best bid/ask; replace it with your own logic behind `STRATEGY_IF`.
-- **Datapath width is 8 bits**, sized for 1 GbE line rate. Moving to 10/25 GbE needs a wider datapath.
-- **No VLAN tags**, and the **UDP checksum is captured but not verified** (the link FCS is relied on).
-- **DDR access** goes through `DDR4_CONTROLLER_WRAPPER`, a boundary to the PS DDR4 subsystem (S_AXI_HP) or a vendor MIG, not a memory controller.
-- The ITCH decoder supports a subset of message types; unsupported types raise an error flag in the status register.
-- This is research / educational RTL. It has not been validated against a live exchange feed or certified for production trading. Do not connect it to a live venue without independent verification.
-
-## License
-
-Add your license here (for example MIT or Apache-2.0).
+<img src="IMAGES/5.png" alt="Device view of the placed design">
+<br><em>Placed design on the XCZU7EV device view. The design occupies a compact region of the fabric, leaving the rest free for expansion.</em>
