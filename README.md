@@ -1,4 +1,5 @@
-# QUANT_RTL — FPGA Market-Data-to-Order Pipeline in SystemVerilog
+# QUANT RTL FPGA
+## Market Data to Order Pipeline in SystemVerilog
 
 A complete, synthesizable **low-latency trading datapath** written in SystemVerilog and implemented in Vivado for the **AMD/Xilinx Zynq UltraScale+ XCZU7EV** (ZCU104 board). It takes raw Ethernet frames carrying **Nasdaq ITCH 5.0** market data over **MoldUDP64**, maintains a full **order book in hardware**, runs a strategy through a **pre-trade risk gate**, and emits **OUCH 5.0** orders over **SoupBinTCP**, all in one FPGA design with no CPU in the data path.
 
