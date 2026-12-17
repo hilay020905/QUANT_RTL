@@ -1,0 +1,3 @@
+VTB_ITCH_MESSAGE_CONTROLLER__DepSet_hfdba7e9e__0__Slow.o: \
+ VTB_ITCH_MESSAGE_CONTROLLER__DepSet_hfdba7e9e__0__Slow.cpp VTB__pch.h \
+ VTB_ITCH_MESSAGE_CONTROLLER.h VTB__Syms.h

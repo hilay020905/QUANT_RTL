@@ -1,0 +1,3 @@
+VTB_AXI_DMA_INTERFACE__DepSet_ha438be4a__0.o: \
+ VTB_AXI_DMA_INTERFACE__DepSet_ha438be4a__0.cpp VTB__pch.h \
+ VTB_AXI_DMA_INTERFACE.h VTB__Syms.h

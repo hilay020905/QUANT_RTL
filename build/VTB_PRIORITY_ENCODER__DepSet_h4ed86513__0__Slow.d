@@ -1,0 +1,3 @@
+VTB_PRIORITY_ENCODER__DepSet_h4ed86513__0__Slow.o: \
+ VTB_PRIORITY_ENCODER__DepSet_h4ed86513__0__Slow.cpp VTB__pch.h \
+ VTB_PRIORITY_ENCODER.h

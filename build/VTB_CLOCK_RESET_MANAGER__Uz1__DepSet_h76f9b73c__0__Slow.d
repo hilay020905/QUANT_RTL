@@ -1,0 +1,3 @@
+VTB_CLOCK_RESET_MANAGER__Uz1__DepSet_h76f9b73c__0__Slow.o: \
+ VTB_CLOCK_RESET_MANAGER__Uz1__DepSet_h76f9b73c__0__Slow.cpp VTB__pch.h \
+ VTB_CLOCK_RESET_MANAGER__Uz1.h

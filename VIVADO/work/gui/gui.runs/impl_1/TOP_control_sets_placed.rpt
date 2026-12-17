@@ -1,0 +1,442 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Thu Dec 17 11:09:29 2026
+| Host         : HILAY running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file TOP_control_sets_placed.rpt
+| Design       : TOP
+| Device       : xczu7ev
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |   364 |
+|    Minimum number of control sets                        |   364 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |   157 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |   364 |
+| >= 0 to < 4        |    19 |
+| >= 4 to < 6        |    34 |
+| >= 6 to < 8        |     8 |
+| >= 8 to < 10       |   160 |
+| >= 10 to < 12      |     8 |
+| >= 12 to < 14      |     7 |
+| >= 14 to < 16      |     5 |
+| >= 16              |   123 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              80 |           61 |
+| No           | No                    | Yes                    |            3224 |          875 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |             320 |          108 |
+| Yes          | No                    | Yes                    |            7419 |         1365 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++-----------------------+--------------------------------------------------------+-----------------------+------------------+----------------+--------------+
+|      Clock Signal     |                      Enable Signal                     |    Set/Reset Signal   | Slice Load Count | Bel Load Count | Bels / Slice |
++-----------------------+--------------------------------------------------------+-----------------------+------------------+----------------+--------------+
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/FSM_sequential_st[1]_i_1__0_n_0             | u_crm/u_core/sr[7]    |                1 |              2 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_udp/FSM_onehot_st[1]_i_1__0_n_0                      | u_crm/u_core/sr[7]    |                1 |              2 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_ip/FSM_onehot_st[1]_i_1_n_0                          | u_crm/u_core/sr[7]    |                1 |              2 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/st[1]_i_1_n_0                        | u_crm/u_core/sr[7]    |                2 |              2 |         1.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_eth/tap_fire0                                        | u_crm/u_core/sr[7]    |                1 |              2 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_soup/st[1]_i_1__1_n_0                          | u_crm/u_core/sr[7]    |                2 |              2 |         1.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_mic/m_valid0                                         | u_crm/u_core/sr[7]    |                1 |              2 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/st[1]_i_1__0_n_0                     | u_crm/u_core/sr[7]    |                1 |              2 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_sctl/FSM_sequential_st[1]_i_1__3_n_0                 | u_crm/u_core/sr[7]    |                1 |              2 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_csr/p_3_in                                           | u_crm/u_core/sr[7]    |                1 |              2 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_dma/FSM_onehot_rs[2]_i_1_n_0                         | u_crm/u_core/sr[7]    |                1 |              3 |         3.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_dma/FSM_onehot_ws[2]_i_1_n_0                         | u_crm/u_core/sr[7]    |                2 |              3 |         1.50 |
+|  mac_tx_clk           |                                                        | u_crm/u_core/arst_n_0 |                1 |              3 |         3.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_rec/FSM_sequential_st[2]_i_1__1_n_0                  | u_crm/u_core/sr[7]    |                2 |              3 |         1.50 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_dec/rsp_reg[kind][0]_0[0]                      | u_crm/u_core/sr[7]    |                1 |              3 |         3.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_dec/rsp_reg[kind][0]_1[0]                      | u_crm/u_core/sr[7]    |                2 |              3 |         1.50 |
+|  u_crm/g_mmcm.u_clk_0 | u_defr/FSM_sequential_st[2]_i_1__0_n_0                 | u_crm/u_core/sr[7]    |                2 |              3 |         1.50 |
+|  mac_rx_clk           |                                                        | u_crm/u_core/arst_n_0 |                1 |              3 |         3.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_mem/u_r/FSM_onehot_rs_reg[0][0]                      | u_crm/u_core/sr[7]    |                1 |              3 |         3.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_tcp/connected_reg_5[0]                         | u_crm/u_core/sr[7]    |                1 |              4 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l3/u_hash/settle_reg[0][0]                    | u_crm/u_core/sr[7]    |                1 |              4 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/connected_reg_4[0]                          | u_crm/u_core/sr[7]    |                1 |              4 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/connected_reg_1[0]                          | u_crm/u_core/sr[7]    |                2 |              4 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/connected_reg_5[0]                          | u_crm/u_core/sr[7]    |                2 |              4 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_eth/cnt                                              | u_crm/u_core/sr[7]    |                1 |              4 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/connected_reg_6[0]                          | u_crm/u_core/sr[7]    |                2 |              4 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_soup/seq_bcd[19][3]_i_1_n_0                    | u_crm/u_core/sr[7]    |                1 |              4 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_soup/seq_bcd[9][3]_i_1_n_0                     | u_crm/u_core/sr[7]    |                2 |              4 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/connected_reg_7[0]                          | u_crm/u_core/sr[7]    |                1 |              4 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_tcp/connected_reg_4[0]                         | u_crm/u_core/sr[7]    |                2 |              4 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_tcp/connected_reg_1[0]                         | u_crm/u_core/sr[7]    |                2 |              4 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_tcp/connected_reg_3[0]                         | u_crm/u_core/sr[7]    |                2 |              4 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_tcp/connected_reg_6[0]                         | u_crm/u_core/sr[7]    |                1 |              4 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_tcp/connected_reg_8[0]                         | u_crm/u_core/sr[7]    |                1 |              4 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_tcp/connected_reg_7[0]                         | u_crm/u_core/sr[7]    |                2 |              4 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/E[0]                                        | u_crm/u_core/sr[7]    |                1 |              4 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/connected_reg[0]                            | u_crm/u_core/sr[7]    |                2 |              4 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/connected_reg_0[0]                          | u_crm/u_core/sr[7]    |                2 |              4 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_risk/u_val/u_chk/reason_reg[2]_0[0]                  | u_crm/u_core/sr[7]    |                1 |              4 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_lenfifo/rd_data[11]_i_1_n_0                          | u_crm/u_core/sr[7]    |                1 |              4 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_om/cmd_valid_reg_3[0]                                | u_crm/u_core/sr[7]    |                4 |              4 |         1.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_dif/cap_len_valid_reg_0[0]                           | u_crm/u_core/sr[7]    |                1 |              4 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_mic/ws                                               | u_crm/u_core/sr[7]    |                2 |              4 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_soup/seq_bcd[18][3]_i_1_n_0                    | u_crm/u_core/sr[7]    |                2 |              4 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/connected_reg_2[0]                          | u_crm/u_core/sr[7]    |                2 |              4 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/connected_reg_3[0]                          | u_crm/u_core/sr[7]    |                2 |              4 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_soup/FSM_onehot_ts[2]_i_1_n_0                  | u_crm/u_core/sr[7]    |                2 |              5 |         2.50 |
+|  u_crm/g_mmcm.u_clk_0 | u_defr/cnt                                             | u_crm/u_core/sr[7]    |                2 |              5 |         2.50 |
+|  u_crm/g_mmcm.u_clk_0 | u_mic/wleft[4]_i_1__0_n_0                              | u_crm/u_core/sr[7]    |                2 |              5 |         2.50 |
+|  u_crm/g_mmcm.u_clk_0 | u_bufs/len_reg_0_15_0_11_i_1_n_0                       | u_crm/u_core/sr[7]    |                1 |              5 |         5.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_risk/u_val/u_chk/FSM_onehot_st_reg[4][0]             | u_crm/u_core/sr[7]    |                2 |              5 |         2.50 |
+|  u_crm/g_mmcm.u_clk_0 | u_risk/u_val/u_chk/done                                | u_crm/u_core/sr[7]    |                2 |              5 |         2.50 |
+|  u_crm/g_mmcm.u_clk_0 | u_csr/rp0                                              | u_crm/u_core/sr[7]    |                1 |              5 |         5.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr[7]_i_1_n_0                              | u_crm/u_core/sr[7]    |                1 |              6 |         6.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_2[0]                             | u_crm/u_core/sr[7]    |                2 |              6 |         3.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l3/u_hash/FSM_sequential_st_reg[1][0]         | u_crm/u_core/sr[7]    |                4 |              6 |         1.50 |
+|  u_crm/g_mmcm.u_clk_0 | u_ip/frag_offset[12]_i_1_n_0                           | u_crm/u_core/sr[7]    |                1 |              6 |         6.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_idec/E[0]                                            | u_crm/u_core/sr[7]    |                3 |              6 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_etx/idx                                              | u_crm/u_core/sr[7]    |                1 |              6 |         6.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_defr/E[0]                                            | u_crm/u_core/sr[7]    |                4 |              6 |         1.50 |
+|  u_crm/g_mmcm.u_clk_0 | u_ictl/u_q/rp_rep[0]_i_1_n_0                           | u_crm/u_core/sr[7]    |                2 |              7 |         3.50 |
+|  u_crm/g_mmcm.u_clk_0 |                                                        | u_crm/u_core/arst_n_0 |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_5[0]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_10[2]                            | u_crm/u_core/sr[7]    |                7 |              8 |         1.14 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_4[3]                             | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_0[0]                             | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_5[0]                             | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_8[3]                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_9[3]                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_8[2]                             | u_crm/u_core/sr[7]    |                2 |              8 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_7[0]                             | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_3[0]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_8[1]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_5[3]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_6[1]                             | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_7[1]                             | u_crm/u_core/sr[7]    |                2 |              8 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_8[0]                             | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_6[2]                             | u_crm/u_core/sr[7]    |                2 |              8 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_10[1]                            | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_12[1]                            | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_dec/cnt[7]_i_1_n_0                             | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_6[1]                             | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_4[2]                             | u_crm/u_core/sr[7]    |                2 |              8 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_8[3]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_8[2]                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_8[1]                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_4[3]                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_22[3]                            | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_18[2]                            | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/len[15]_i_1_n_0                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_11[2]                            | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_12[3]                            | u_crm/u_core/sr[7]    |                2 |              8 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_10[3]                            | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_18[1]                            | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_17[1]                            | u_crm/u_core/sr[7]    |                8 |              8 |         1.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_20[1]                            | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_16[2]                            | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_0[1]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_1[0]                             | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_0[0]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_17[0]                            | u_crm/u_core/sr[7]    |                7 |              8 |         1.14 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/pkt_type[7]_i_1_n_0                         | u_crm/u_core/sr[7]    |                2 |              8 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_19[1]                            | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_14[3]                            | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_ip/hi[7]_i_1_n_0                                     | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_ip/frag_offset[7]_i_1_n_0                            | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_ip/protocol[7]_i_1_n_0                               | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_ip/ihl[3]_i_1_n_0                                    | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_22[2]                            | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_ip/total_len[15]_i_1_n_0                             | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_ip/total_len[7]_i_1_n_0                              | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_1[2]                             | u_crm/u_core/sr[7]    |                7 |              8 |         1.14 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/len_0[5]                                    | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_2[2]                             | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_2[1]                             | u_crm/u_core/sr[7]    |                7 |              8 |         1.14 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_16[3]                            | u_crm/u_core/sr[7]    |                2 |              8 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_13[2]                            | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_1[1]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_7[3]                             | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_2[0]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_22[1]                            | u_crm/u_core/sr[7]    |                8 |              8 |         1.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_7[3]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_2[3]                             | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_15[2]                            | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_19[0]                            | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_10[0]                            | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_13[0]                            | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_11[3]                            | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_22[0]                            | u_crm/u_core/sr[7]    |                7 |              8 |         1.14 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_11[1]                            | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_defr/p_0_in__0[8]                                    | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_0[2]                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_rec/retry[7]_i_1_n_0                                 | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_rec/timer[7]_i_1_n_0                                 | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_16[0]                            | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_21[3]                            | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_3[1]                             | u_crm/u_core/sr[7]    |                7 |              8 |         1.14 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_0[3]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_12[0]                            | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_19[3]                            | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_21[2]                            | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_21[1]                            | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_21[0]                            | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/E[0]                                            | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/E[1]                                            | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/E[3]                                            | u_crm/u_core/sr[7]    |                2 |              8 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/E[2]                                            | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_1[3]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_3[2]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_2[1]                             | u_crm/u_core/sr[7]    |                7 |              8 |         1.14 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_1[0]                             | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_1[1]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_0[2]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_1[2]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_2[0]                             | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_0[0]                             | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_2[2]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_0[1]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_2[3]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_3[0]                             | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_0[3]                             | u_crm/u_core/sr[7]    |                2 |              8 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_13[3]                            | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_17[3]                            | u_crm/u_core/sr[7]    |                7 |              8 |         1.14 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_17[2]                            | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_1[3]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_13[1]                            | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_15[3]                            | u_crm/u_core/sr[7]    |                2 |              8 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_15[0]                            | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_18[3]                            | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_20[0]                            | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_14[1]                            | u_crm/u_core/sr[7]    |                7 |              8 |         1.14 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_14[2]                            | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_15[1]                            | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_16[1]                            | u_crm/u_core/sr[7]    |                2 |              8 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_19[2]                            | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_14[0]                            | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_20[3]                            | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_11[0]                            | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_18[0]                            | u_crm/u_core/sr[7]    |                2 |              8 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_20[2]                            | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[4]_3[3]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_12[2]                            | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_9[1]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_0[2]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_0[1]                             | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_7[1]                             | u_crm/u_core/sr[7]    |                7 |              8 |         1.14 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_6[0]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_3[2]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_3[1]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_1[0]                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_3[1]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_0[3]                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_4[0]                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_5[1]                             | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_1[2]                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_3[2]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_5[2]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_1[3]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_6[0]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_3[3]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_6[3]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_1[1]                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_3[3]                             | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_4[1]                             | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_9[0]                             | u_crm/u_core/sr[7]    |                6 |              8 |         1.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_5[2]                             | u_crm/u_core/sr[7]    |                5 |              8 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_4[0]                             | u_crm/u_core/sr[7]    |                7 |              8 |         1.14 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_6[2]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_7[0]                             | u_crm/u_core/sr[7]    |                7 |              8 |         1.14 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_5[3]                             | u_crm/u_core/sr[7]    |                8 |              8 |         1.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_6[3]                             | u_crm/u_core/sr[7]    |                4 |              8 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_3[0]                             | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_4[2]                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_7[2]                             | u_crm/u_core/sr[7]    |                7 |              8 |         1.14 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_8[0]                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[5]_9[2]                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_4[1]                             | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_5[1]                             | u_crm/u_core/sr[7]    |                1 |              8 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_addr_reg[6]_7[2]                             | u_crm/u_core/sr[7]    |                3 |              8 |         2.67 |
+|  mac_tx_clk           | u_mac/u_tx/skid[8]_i_1__0_n_0                          | u_crm/u_tx/sr[2]      |                3 |              9 |         3.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_tcp/u_tx/u_skid/skid_v                         | u_crm/u_core/sr[7]    |                4 |              9 |         2.25 |
+|  u_crm/g_mmcm.u_clk_0 | u_capfifo/wr                                           | u_crm/u_core/sr[7]    |                3 |             10 |         3.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/sweep                                | u_crm/u_core/sr[7]    |                5 |             10 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/sweep                                | u_crm/u_core/sr[7]    |                3 |             10 |         3.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_capfifo/mem_reg_i_1_n_0                              | u_crm/u_core/sr[7]    |                2 |             10 |         5.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_tcp/u_tx/u_skid/m_valid0                       | u_crm/u_core/sr[7]    |                5 |             10 |         2.00 |
+|  mac_tx_clk           | u_mac/u_tx/m_valid0                                    | u_crm/u_tx/sr[2]      |                3 |             10 |         3.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_soup/idle_tx[10]_i_1_n_0                       | u_crm/u_core/sr[7]    |                3 |             11 |         3.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_etx/FSM_onehot_st[3]_i_1_n_0                         | u_crm/u_core/sr[7]    |                5 |             11 |         2.20 |
+|  u_crm/g_mmcm.u_clk_0 | u_frames/E[0]                                          | u_crm/u_core/sr[7]    |                4 |             12 |         3.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/ar_full0                                        | u_crm/u_core/sr[7]    |                4 |             12 |         3.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_dif/n                                                | u_crm/u_core/sr[7]    |                5 |             12 |         2.40 |
+|  u_crm/g_mmcm.u_clk_0 | u_lenfifo/rd_data[11]_i_1_n_0                          |                       |                1 |             12 |        12.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l3/u_hash/sweep[11]_i_1_n_0                   | u_crm/u_core/sr[7]    |                5 |             12 |         2.40 |
+|  u_crm/g_mmcm.u_clk_0 | u_lenfifo/E[0]                                         | u_crm/u_core/sr[7]    |                5 |             12 |         2.40 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l3/u_hash/FSM_sequential_st_reg[0]_0[0]       | u_crm/u_core/sr[7]    |                3 |             12 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_tcp/u_rx/ce_reg[0]                             | u_crm/u_core/sr[7]    |                5 |             14 |         2.80 |
+|  u_crm/g_mmcm.u_clk_0 | u_rxcdc/mem_reg_bram_0_2[0]                            | u_crm/u_core/sr[7]    |                6 |             14 |         2.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_rxcdc/mem_reg_bram_0_1[0]                            | u_crm/u_core/sr[7]    |                5 |             14 |         2.80 |
+|  u_crm/g_mmcm.u_clk_0 | u_frames/rd                                            | u_crm/u_core/sr[7]    |                6 |             14 |         2.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_csr/E[0]                                             | u_crm/u_core/sr[7]    |                5 |             15 |         3.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_eth/ethertype[15]_i_1_n_0                            | u_crm/u_core/sr[7]    |                1 |             16 |        16.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_dif/cap_len_valid_reg_0[0]                           |                       |                1 |             16 |        16.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_bufs/len_reg_0_15_0_11_i_1_n_0                       |                       |                1 |             16 |        16.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_om/slot[0][age][15]_i_1_n_0                          | u_crm/u_core/sr[7]    |                5 |             16 |         3.20 |
+|  u_crm/g_mmcm.u_clk_0 | u_om/slot[1][age][15]_i_1_n_0                          | u_crm/u_core/sr[7]    |                5 |             16 |         3.20 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l3/u_hash/rd_d                                | u_crm/u_core/sr[7]    |                8 |             16 |         2.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_udp/udp_len[15]_i_1_n_0                              | u_crm/u_core/sr[7]    |                3 |             16 |         5.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_defr/msg_count[15]_i_1_n_0                           | u_crm/u_core/sr[7]    |                7 |             16 |         2.29 |
+|  u_crm/g_mmcm.u_clk_0 | u_defr/left[15]_i_1__0_n_0                             | u_crm/u_core/sr[7]    |                5 |             16 |         3.20 |
+|  u_crm/g_mmcm.u_clk_0 | u_defr/fire                                            | u_crm/u_core/sr[7]    |                7 |             16 |         2.29 |
+|  u_crm/g_mmcm.u_clk_0 | u_etx/frame[303]                                       | u_crm/u_core/sr[7]    |                5 |             16 |         3.20 |
+|  u_crm/g_mmcm.u_clk_0 | u_defr/skip[15]_i_1_n_0                                | u_crm/u_core/sr[7]    |                4 |             16 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_eth/fire                                             | u_crm/u_core/sr[7]    |                4 |             16 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_udp/dst_port[15]_i_1_n_0                             | u_crm/u_core/sr[7]    |                1 |             16 |        16.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_defr/remain[15]_i_1_n_0                              | u_crm/u_core/sr[7]    |                4 |             16 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_seq/skip_count[15]_i_1_n_0                           | u_crm/u_core/sr[7]    |                5 |             17 |         3.40 |
+|  u_crm/g_mmcm.u_clk_0 | u_rec/FSM_onehot_st_reg[1][0]                          | u_crm/u_core/sr[7]    |                2 |             20 |        10.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_ip/sum[0]_i_1_n_0                                    | u_crm/u_core/sr[7]    |                3 |             20 |         6.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_mic/araddr[31]_i_1_n_0                               | u_crm/u_core/sr[7]    |               12 |             30 |         2.50 |
+|  u_crm/g_mmcm.u_clk_0 | u_mem/u_ar/skid[39]_i_1__0_n_0                         | u_crm/u_core/sr[7]    |               11 |             30 |         2.73 |
+|  u_crm/g_mmcm.u_clk_0 | u_mem/u_ar/m_valid0                                    | u_crm/u_core/sr[7]    |               11 |             31 |         2.82 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_dec/rsp_reg[kind][2]_2[0]                      | u_crm/u_core/sr[7]    |               12 |             32 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_dec/rsp_reg[kind][2]_3[0]                      | u_crm/u_core/sr[7]    |               12 |             32 |         2.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_dec/rsp_reg[kind][2]_4[0]                      | u_crm/u_core/sr[7]    |                9 |             32 |         3.56 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_tcp/u_rx/m_valid_reg_1[0]                      | u_crm/u_core/sr[7]    |                7 |             32 |         4.57 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l3/u_entry/cur_reg[better]                    | u_crm/u_core/sr[7]    |                4 |             32 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l3/u_entry/cur_reg[better]_0                  | u_crm/u_core/sr[7]    |                4 |             32 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_csr/fill_valid_reg                                   | u_crm/u_core/sr[7]    |                4 |             32 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_csr/rej_pulse_reg                                    | u_crm/u_core/sr[7]    |                4 |             32 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/ar_full_reg_n_0                                 | u_crm/u_core/sr[7]    |               20 |             32 |         1.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_ip/dst_ip[31]_i_1_n_0                                | u_crm/u_core/sr[7]    |                3 |             32 |        10.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_dec/rsp_reg[kind][2]_5[0]                      | u_crm/u_core/sr[7]    |                8 |             32 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_dec/rsp_reg[kind][2]_6[0]                      | u_crm/u_core/sr[7]    |               13 |             32 |         2.46 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_dec/rsp_reg[kind][2]_7[0]                      | u_crm/u_core/sr[7]    |               10 |             32 |         3.20 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_dec/rsp_reg[kind][2]_0[0]                      | u_crm/u_core/sr[7]    |               10 |             32 |         3.20 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_dec/rsp_reg[kind][2]_1[0]                      | u_crm/u_core/sr[7]    |                7 |             32 |         4.57 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_dec/rsp_reg[kind][1]_2[0]                      | u_crm/u_core/sr[7]    |                4 |             33 |         8.25 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l3/offset[31]_i_1_n_0                         | u_crm/u_core/sr[7]    |                6 |             34 |         5.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_mem/u_r/FSM_onehot_rs_reg[2][0]                      | u_crm/u_core/sr[7]    |               10 |             34 |         3.40 |
+|  mac_tx_clk           |                                                        | u_crm/u_tx/sr[2]      |                9 |             34 |         3.78 |
+|  u_crm/g_mmcm.u_clk_0 | u_risk/u_val/u_chk/E[0]                                | u_crm/u_core/sr[7]    |               10 |             35 |         3.50 |
+|  u_crm/g_mmcm.u_clk_0 | u_axil/wr_data[31]_i_1_n_0                             | u_crm/u_core/sr[7]    |               10 |             36 |         3.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_mic/awaddr[31]_i_1_n_0                               | u_crm/u_core/sr[7]    |               16 |             37 |         2.31 |
+|  u_crm/g_mmcm.u_clk_0 | u_mem/u_aw/skid[39]_i_1_n_0                            | u_crm/u_core/sr[7]    |               12 |             37 |         3.08 |
+|  u_crm/g_mmcm.u_clk_0 | u_mem/u_aw/m_valid0                                    | u_crm/u_core/sr[7]    |               13 |             38 |         2.92 |
+|  u_crm/g_mmcm.u_clk_0 | u_om/fill_side_reg_1                                   | u_crm/u_core/sr[7]    |                6 |             40 |         6.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_om/fill_side_reg_0                                   | u_crm/u_core/sr[7]    |                5 |             40 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_mic/FSM_onehot_ws_reg[2][0]                          | u_crm/u_core/sr[7]    |               14 |             41 |         2.93 |
+|  u_crm/g_mmcm.u_clk_0 | u_risk/u_val/FSM_onehot_st_reg_n_0_[1]                 | u_crm/u_core/sr[7]    |                7 |             42 |         6.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_eth/dst_mac[47]_i_1_n_0                              | u_crm/u_core/sr[7]    |                5 |             48 |         9.60 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/cnt0                                 |                       |               48 |             56 |         1.17 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/cnt0                                 |                       |               44 |             56 |         1.27 |
+|  mac_rx_clk           |                                                        | u_crm/u_rx/sr[2]      |               12 |             57 |         4.75 |
+|  u_crm/g_mmcm.u_clk_0 | u_seq/highest_seq[63]_i_1_n_0                          | u_crm/u_core/sr[7]    |               11 |             64 |         5.82 |
+|  u_crm/g_mmcm.u_clk_0 | u_om/next_ref[0]_i_1_n_0                               | u_crm/u_core/sr[7]    |                8 |             64 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_dif/cap_word[63]_i_1_n_0                             | u_crm/u_core/sr[7]    |               12 |             64 |         5.33 |
+|  u_crm/g_mmcm.u_clk_0 | u_dif/acc                                              | u_crm/u_core/sr[7]    |               16 |             64 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_defr/seq[63]_i_1_n_0                                 | u_crm/u_core/sr[7]    |               14 |             64 |         4.57 |
+|  u_crm/g_mmcm.u_clk_0 | u_om/slot[0][new_ref][31]_i_1_n_0                      | u_crm/u_core/sr[7]    |               23 |             64 |         2.78 |
+|  u_crm/g_mmcm.u_clk_0 | u_csr/msg_done_reg                                     | u_crm/u_core/sr[7]    |                8 |             64 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_om/slot[1][new_ref][31]_i_1_n_0                      | u_crm/u_core/sr[7]    |               27 |             64 |         2.37 |
+|  u_crm/g_mmcm.u_clk_0 | u_mem/u_w/skid[64]_i_1_n_0                             | u_crm/u_core/sr[7]    |               14 |             65 |         4.64 |
+|  u_crm/g_mmcm.u_clk_0 | u_sctl/E[0]                                            | u_crm/u_core/sr[7]    |               26 |             65 |         2.50 |
+|  u_crm/g_mmcm.u_clk_0 | u_mem/u_r/skid[66]_i_1_n_0                             | u_crm/u_core/sr[7]    |               17 |             66 |         3.88 |
+|  u_crm/g_mmcm.u_clk_0 | u_mem/u_w/m_valid0                                     | u_crm/u_core/sr[7]    |               15 |             66 |         4.40 |
+|  u_crm/g_mmcm.u_clk_0 | u_dif/m_valid_reg[0]                                   | u_crm/u_core/sr[7]    |               17 |             67 |         3.94 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l3/u_hash/rd_valid_reg[0]                     | u_crm/u_core/sr[7]    |               21 |             67 |         3.19 |
+|  u_crm/g_mmcm.u_clk_0 | u_rec/req_seq[63]_i_1_n_0                              | u_crm/u_core/sr[7]    |               16 |             75 |         4.69 |
+|  u_crm/g_mmcm.u_clk_0 |                                                        |                       |               61 |             80 |         1.31 |
+|  u_crm/g_mmcm.u_clk_0 | u_csr/hdr_valid_reg[0]                                 | u_crm/u_core/sr[7]    |               20 |             80 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_defr/session[79]_i_1_n_0                             | u_crm/u_core/sr[7]    |               17 |             80 |         4.71 |
+|  u_crm/g_mmcm.u_clk_0 | u_defr/hdr_valid_reg_1[0]                              | u_crm/u_core/sr[7]    |               11 |             81 |         7.36 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/idx__0                               | u_crm/u_core/sr[7]    |               53 |             96 |         1.81 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/idx__0                               | u_crm/u_core/sr[7]    |               57 |             96 |         1.68 |
+|  u_crm/g_mmcm.u_clk_0 | u_sctl/FSM_sequential_st_reg[0]_0[0]                   | u_crm/u_core/sr[7]    |               18 |             98 |         5.44 |
+|  u_crm/g_mmcm.u_clk_0 | u_sctl/q                                               | u_crm/u_core/sr[7]    |               34 |             98 |         2.88 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l3/u_hash/sweeping_reg_0[0]                   | u_crm/u_core/sr[7]    |               34 |            128 |         3.76 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/left_reg[14]_1[0]                           | u_crm/u_core/sr[7]    |               59 |            132 |         2.24 |
+|  u_crm/g_mmcm.u_clk_0 | u_om/cmd17_out                                         | u_crm/u_core/sr[7]    |               32 |            135 |         4.22 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l3/lvl_side_i_1_n_0                           | u_crm/u_core/sr[7]    |               81 |            148 |         1.83 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_128_191_14_20_i_1_n_0     |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_192_255_14_20_i_1_n_0     |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_256_319_14_20_i_1_n_0     |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_384_447_14_20_i_1_n_0     |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_320_383_14_20_i_1_n_0     |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_448_511_14_20_i_1_n_0     |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_576_639_14_20_i_1_n_0     |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_512_575_14_20_i_1_n_0     |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_640_703_14_20_i_1__0_n_0  |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_960_1023_14_20_i_1__0_n_0 |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_896_959_14_20_i_1__0_n_0  |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_768_831_14_20_i_1__0_n_0  |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_832_895_14_20_i_1__0_n_0  |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_704_767_14_20_i_1__0_n_0  |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_64_127_14_20_i_1__0_n_0   |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_576_639_14_20_i_1__0_n_0  |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_448_511_14_20_i_1__0_n_0  |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_384_447_14_20_i_1__0_n_0  |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_704_767_14_20_i_1_n_0     |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_64_127_14_20_i_1_n_0      |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_768_831_14_20_i_1_n_0     |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_896_959_14_20_i_1_n_0     |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_832_895_14_20_i_1_n_0     |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_512_575_14_20_i_1__0_n_0  |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_256_319_14_20_i_1__0_n_0  |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_320_383_14_20_i_1__0_n_0  |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_192_255_14_20_i_1__0_n_0  |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_128_191_14_20_i_1__0_n_0  |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_ask/mem_reg_r1_0_63_14_20_i_14__0_n_0    |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_640_703_14_20_i_1_n_0     |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_0_63_14_20_i_14_n_0       |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l2/u_bid/mem_reg_r1_960_1023_14_20_i_1_n_0    |                       |               22 |            176 |         8.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_book/u_l3/u_hash/E[0]                                | u_crm/u_core/sr[7]    |               67 |            194 |         2.90 |
+|  u_crm/g_mmcm.u_clk_0 | u_ictl/u_q/rd_data[203]_i_1_n_0                        |                       |               15 |            196 |        13.07 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_rx/pkt_type_reg[1]_0[0]                        | u_crm/u_core/sr[7]    |               68 |            216 |         3.18 |
+|  u_crm/g_mmcm.u_clk_0 | u_idec/ev[kind][2]_i_1_n_0                             | u_crm/u_core/sr[7]    |               54 |            222 |         4.11 |
+|  u_crm/g_mmcm.u_clk_0 | u_ip/fire                                              | u_crm/u_core/sr[7]    |               56 |            224 |         4.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_iparse/E[0]                                          | u_crm/u_core/sr[7]    |               61 |            224 |         3.67 |
+|  u_crm/g_mmcm.u_clk_0 | u_idec/wr                                              |                       |               15 |            240 |        16.00 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_tcp/u_tx/u_skid/left                           | u_crm/u_core/sr[7]    |               67 |            284 |         4.24 |
+|  u_crm/g_mmcm.u_clk_0 | u_otx/u_tcp/u_tx/u_skid/E[0]                           | u_crm/u_core/sr[7]    |               77 |            357 |         4.64 |
+|  u_crm/g_mmcm.u_clk_0 | u_rec/E[0]                                             | u_crm/u_core/sr[7]    |               98 |            480 |         4.90 |
+|  u_crm/g_mmcm.u_clk_0 |                                                        | u_crm/u_core/sr[7]    |              865 |           3119 |         3.61 |
++-----------------------+--------------------------------------------------------+-----------------------+------------------+----------------+--------------+
+
+

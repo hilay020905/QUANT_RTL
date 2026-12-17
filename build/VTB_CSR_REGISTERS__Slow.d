@@ -1,0 +1,2 @@
+VTB_CSR_REGISTERS__Slow.o: VTB_CSR_REGISTERS__Slow.cpp VTB__pch.h \
+ VTB_CSR_REGISTERS.h VTB__Syms.h

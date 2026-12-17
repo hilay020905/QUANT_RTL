@@ -1,0 +1,3 @@
+VTB_DMA_CONTROLLER__DepSet_hf0c097c5__0.o: \
+ VTB_DMA_CONTROLLER__DepSet_hf0c097c5__0.cpp VTB__pch.h \
+ VTB_DMA_CONTROLLER.h VTB__Syms.h

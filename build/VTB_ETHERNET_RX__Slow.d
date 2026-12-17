@@ -1,0 +1,2 @@
+VTB_ETHERNET_RX__Slow.o: VTB_ETHERNET_RX__Slow.cpp VTB__pch.h \
+ VTB_ETHERNET_RX.h VTB__Syms.h

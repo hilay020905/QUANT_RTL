@@ -1,0 +1,3 @@
+VTB_PULSE_SYNC__DepSet_hb1028894__0.o: \
+ VTB_PULSE_SYNC__DepSet_hb1028894__0.cpp VTB__pch.h VTB_PULSE_SYNC.h \
+ VTB__Syms.h

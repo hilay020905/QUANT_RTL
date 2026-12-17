@@ -1,0 +1,3 @@
+VTB_CSR_REGISTERS__DepSet_hf3f39253__0__Slow.o: \
+ VTB_CSR_REGISTERS__DepSet_hf3f39253__0__Slow.cpp VTB__pch.h \
+ VTB_CSR_REGISTERS.h

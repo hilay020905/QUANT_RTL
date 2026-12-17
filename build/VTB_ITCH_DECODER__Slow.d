@@ -1,0 +1,2 @@
+VTB_ITCH_DECODER__Slow.o: VTB_ITCH_DECODER__Slow.cpp VTB__pch.h \
+ VTB_ITCH_DECODER.h VTB__Syms.h

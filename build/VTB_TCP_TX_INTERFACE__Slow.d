@@ -1,0 +1,2 @@
+VTB_TCP_TX_INTERFACE__Slow.o: VTB_TCP_TX_INTERFACE__Slow.cpp VTB__pch.h \
+ VTB_TCP_TX_INTERFACE.h VTB__Syms.h

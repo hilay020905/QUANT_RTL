@@ -1,0 +1,1445 @@
+
+*** Running vivado
+    with args -log TOP.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source TOP.tcl
+
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Thu Dec 17 10:50:16 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source TOP.tcl -notrace
+Command: synth_design -top TOP -part xczu7ev-ffvc1156-2-e -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Device 21-403] Loading part xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 13488
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1700.328 ; gain = 185.332
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'TOP' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/TOP.SV:3]
+INFO: [Synth 8-6157] synthesizing module 'AXI_LITE_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_LITE_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_LITE_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_LITE_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'AXI_STREAM_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_STREAM_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'AXI_STREAM_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_STREAM_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'AXI_STREAM_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_STREAM_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'AXI_STREAM_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_STREAM_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'AXI_STREAM_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_STREAM_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'AXI_STREAM_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_STREAM_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'AXI_STREAM_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_STREAM_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'AXI_STREAM_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_STREAM_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'MARKET_DATA_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/MARKET_DATA_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'MARKET_DATA_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/MARKET_DATA_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'STRATEGY_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/STRATEGY/STRATEGY_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'STRATEGY_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/STRATEGY/STRATEGY_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'ORDER_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/ORDER_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'ORDER_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/ORDER_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'ORDER_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/ORDER_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'ORDER_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/ORDER_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'CLOCK_RESET_MANAGER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/CLOCK_RESET_MANAGER.SV:2]
+	Parameter USE_MMCM bound to: 1'b1 
+INFO: [Synth 8-6157] synthesizing module 'MMCME4_BASE' [D:/Vivado/2024.2/scripts/rt/data/unisim_comp.v:85108]
+	Parameter CLKFBOUT_MULT_F bound to: 12.000000 - type: double 
+	Parameter CLKIN1_PERIOD bound to: 10.000000 - type: double 
+	Parameter CLKOUT0_DIVIDE_F bound to: 5.000000 - type: double 
+	Parameter DIVCLK_DIVIDE bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME4_BASE' (0#1) [D:/Vivado/2024.2/scripts/rt/data/unisim_comp.v:85108]
+WARNING: [Synth 8-7071] port 'CLKFBOUTB' of module 'MMCME4_BASE' is unconnected for instance 'u_mmcm' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/CLOCK_RESET_MANAGER.SV:16]
+WARNING: [Synth 8-7071] port 'CLKOUT0B' of module 'MMCME4_BASE' is unconnected for instance 'u_mmcm' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/CLOCK_RESET_MANAGER.SV:16]
+WARNING: [Synth 8-7071] port 'CLKOUT1' of module 'MMCME4_BASE' is unconnected for instance 'u_mmcm' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/CLOCK_RESET_MANAGER.SV:16]
+WARNING: [Synth 8-7071] port 'CLKOUT1B' of module 'MMCME4_BASE' is unconnected for instance 'u_mmcm' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/CLOCK_RESET_MANAGER.SV:16]
+WARNING: [Synth 8-7071] port 'CLKOUT2' of module 'MMCME4_BASE' is unconnected for instance 'u_mmcm' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/CLOCK_RESET_MANAGER.SV:16]
+WARNING: [Synth 8-7071] port 'CLKOUT2B' of module 'MMCME4_BASE' is unconnected for instance 'u_mmcm' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/CLOCK_RESET_MANAGER.SV:16]
+WARNING: [Synth 8-7071] port 'CLKOUT3' of module 'MMCME4_BASE' is unconnected for instance 'u_mmcm' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/CLOCK_RESET_MANAGER.SV:16]
+WARNING: [Synth 8-7071] port 'CLKOUT3B' of module 'MMCME4_BASE' is unconnected for instance 'u_mmcm' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/CLOCK_RESET_MANAGER.SV:16]
+WARNING: [Synth 8-7071] port 'CLKOUT4' of module 'MMCME4_BASE' is unconnected for instance 'u_mmcm' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/CLOCK_RESET_MANAGER.SV:16]
+WARNING: [Synth 8-7071] port 'CLKOUT5' of module 'MMCME4_BASE' is unconnected for instance 'u_mmcm' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/CLOCK_RESET_MANAGER.SV:16]
+WARNING: [Synth 8-7071] port 'CLKOUT6' of module 'MMCME4_BASE' is unconnected for instance 'u_mmcm' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/CLOCK_RESET_MANAGER.SV:16]
+WARNING: [Synth 8-7023] instance 'u_mmcm' of module 'MMCME4_BASE' has 18 connections declared, but only 7 given [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/CLOCK_RESET_MANAGER.SV:16]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [D:/Vivado/2024.2/scripts/rt/data/unisim_comp.v:2676]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [D:/Vivado/2024.2/scripts/rt/data/unisim_comp.v:2676]
+INFO: [Synth 8-6157] synthesizing module 'RESET_SYNC' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/UTILITIES/RESET_SYNC.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'RESET_SYNC' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/UTILITIES/RESET_SYNC.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'RESET_SYNC__parameterized0' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/UTILITIES/RESET_SYNC.SV:1]
+	Parameter STAGES bound to: 32'sb00000000000000000000000000001000 
+INFO: [Synth 8-6155] done synthesizing module 'RESET_SYNC__parameterized0' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/UTILITIES/RESET_SYNC.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'CLOCK_RESET_MANAGER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/CLOCK_RESET_MANAGER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'CLOCK_ENABLE' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/UTILITIES/CLOCK_ENABLE.SV:1]
+	Parameter DIVIDE bound to: 32'sb00000000000000111010100110000000 
+INFO: [Synth 8-6155] done synthesizing module 'CLOCK_ENABLE' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/UTILITIES/CLOCK_ENABLE.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'AXI_LITE_SLAVE' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/CONTROL/AXI_LITE_SLAVE.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_LITE_SLAVE' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/CONTROL/AXI_LITE_SLAVE.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'CSR_REGISTERS' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/CONTROL/CSR_REGISTERS.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'CSR_REGISTERS' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/CONTROL/CSR_REGISTERS.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'INTERRUPT_CONTROLLER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/CONTROL/INTERRUPT_CONTROLLER.SV:2]
+	Parameter N bound to: 32'sb00000000000000000000000000000110 
+INFO: [Synth 8-6155] done synthesizing module 'INTERRUPT_CONTROLLER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/CONTROL/INTERRUPT_CONTROLLER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'ETHERNET_MAC_INTERFACE' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ETHERNET/ETHERNET_MAC_INTERFACE.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'SKID_BUFFER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SKID_BUFFER.SV:1]
+	Parameter W bound to: 32'sb00000000000000000000000000001001 
+INFO: [Synth 8-6155] done synthesizing module 'SKID_BUFFER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SKID_BUFFER.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'ETHERNET_MAC_INTERFACE' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ETHERNET/ETHERNET_MAC_INTERFACE.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'ETHERNET_RX' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ETHERNET/ETHERNET_RX.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'ETHERNET_RX' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ETHERNET/ETHERNET_RX.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'PULSE_SYNC' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/UTILITIES/PULSE_SYNC.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'PULSE_SYNC' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/UTILITIES/PULSE_SYNC.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'ASYNC_FIFO' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/ASYNC_FIFO.SV:2]
+	Parameter W bound to: 32'sb00000000000000000000000000001010 
+	Parameter DEPTH bound to: 32'sb00000000000000000000001000000000 
+INFO: [Synth 8-6155] done synthesizing module 'ASYNC_FIFO' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/ASYNC_FIFO.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'FIFO_CONTROLLER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/FIFO_CONTROLLER.SV:3]
+	Parameter DEPTH bound to: 32'sb00000000000000000010000000000000 
+INFO: [Synth 8-6155] done synthesizing module 'FIFO_CONTROLLER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/FIFO_CONTROLLER.SV:3]
+INFO: [Synth 8-6157] synthesizing module 'ETHERNET_PARSER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ETHERNET/ETHERNET_PARSER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'ETHERNET_PARSER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ETHERNET/ETHERNET_PARSER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'IPV4_PARSER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ETHERNET/IPV4_PARSER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'IPV4_PARSER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ETHERNET/IPV4_PARSER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'UDP_PARSER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ETHERNET/UDP_PARSER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'UDP_PARSER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ETHERNET/UDP_PARSER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'MOLDUDP64_DEFRAMER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/MOLDUDP/MOLDUDP64_DEFRAMER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'MOLDUDP64_DEFRAMER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/MOLDUDP/MOLDUDP64_DEFRAMER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'MOLDUDP64_SEQUENCE_MANAGER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/MOLDUDP/MOLDUDP64_SEQUENCE_MANAGER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'MOLDUDP64_SEQUENCE_MANAGER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/MOLDUDP/MOLDUDP64_SEQUENCE_MANAGER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'MOLDUDP64_RECOVERY_CONTROLLER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/MOLDUDP/MOLDUDP64_RECOVERY_CONTROLLER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'MOLDUDP64_RECOVERY_CONTROLLER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/MOLDUDP/MOLDUDP64_RECOVERY_CONTROLLER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'ETHERNET_TX' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ETHERNET/ETHERNET_TX.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'ETHERNET_TX' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ETHERNET/ETHERNET_TX.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'ASYNC_FIFO__parameterized0' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/ASYNC_FIFO.SV:2]
+	Parameter W bound to: 32'sb00000000000000000000000000001001 
+	Parameter DEPTH bound to: 32'sb00000000000000000000000010000000 
+INFO: [Synth 8-6155] done synthesizing module 'ASYNC_FIFO__parameterized0' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/ASYNC_FIFO.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'ITCH_PARSER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ITCH/ITCH_PARSER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'ITCH_PARSER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ITCH/ITCH_PARSER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'ITCH_DECODER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ITCH/ITCH_DECODER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'ITCH_DECODER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ITCH/ITCH_DECODER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'ITCH_MESSAGE_CONTROLLER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ITCH/ITCH_MESSAGE_CONTROLLER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'SYNC_FIFO' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SYNC_FIFO.SV:2]
+	Parameter W bound to: 32'sb00000000000000000000000011001100 
+	Parameter DEPTH bound to: 32'sb00000000000000000000000000100000 
+INFO: [Synth 8-6155] done synthesizing module 'SYNC_FIFO' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SYNC_FIFO.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'ITCH_MESSAGE_CONTROLLER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ITCH/ITCH_MESSAGE_CONTROLLER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'ORDER_BOOK' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK.SV:1]
+	Parameter BUCKETS bound to: 32'sb00000000000000000001000000000000 
+	Parameter WAYS bound to: 32'sb00000000000000000000000000000100 
+	Parameter LEVELS bound to: 32'sb00000000000000000000010000000000 
+	Parameter TICK bound to: 32'sb00000000000000000000000001100100 
+INFO: [Synth 8-6157] synthesizing module 'ORDER_BOOK_L3' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK_L3.SV:2]
+	Parameter BUCKETS bound to: 32'sb00000000000000000001000000000000 
+	Parameter WAYS bound to: 32'sb00000000000000000000000000000100 
+	Parameter LEVELS bound to: 32'sb00000000000000000000010000000000 
+	Parameter TICK bound to: 32'sb00000000000000000000000001100100 
+INFO: [Synth 8-6157] synthesizing module 'ORDER_HASH_TABLE' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_HASH_TABLE.SV:2]
+	Parameter BUCKETS bound to: 32'sb00000000000000000001000000000000 
+	Parameter WAYS bound to: 32'sb00000000000000000000000000000100 
+INFO: [Synth 8-6155] done synthesizing module 'ORDER_HASH_TABLE' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_HASH_TABLE.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'ORDER_ENTRY_MEMORY' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_ENTRY_MEMORY.SV:1]
+	Parameter AW bound to: 32'sb00000000000000000000000000001110 
+	Parameter DW bound to: 32'sb00000000000000000000000001001101 
+INFO: [Synth 8-6155] done synthesizing module 'ORDER_ENTRY_MEMORY' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_ENTRY_MEMORY.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'ORDER_BOOK_L3' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK_L3.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'ORDER_BOOK_L2' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK_L2.SV:1]
+	Parameter LEVELS bound to: 32'sb00000000000000000000010000000000 
+	Parameter AGG_W bound to: 32'sb00000000000000000000000000101000 
+INFO: [Synth 8-6157] synthesizing module 'PRICE_LEVEL' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/PRICE_LEVEL.SV:2]
+	Parameter LEVELS bound to: 32'sb00000000000000000000010000000000 
+	Parameter AGG_W bound to: 32'sb00000000000000000000000000101000 
+INFO: [Synth 8-6155] done synthesizing module 'PRICE_LEVEL' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/PRICE_LEVEL.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'ORDER_BOOK_L2' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK_L2.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'ORDER_BOOK_L1' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK_L1.SV:2]
+	Parameter LEVELS bound to: 32'sb00000000000000000000010000000000 
+	Parameter AGG_W bound to: 32'sb00000000000000000000000000101000 
+	Parameter TICK bound to: 32'sb00000000000000000000000001100100 
+INFO: [Synth 8-6157] synthesizing module 'PRIORITY_ENCODER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/UTILITIES/PRIORITY_ENCODER.SV:2]
+	Parameter WIDTH bound to: 32'sb00000000000000000000010000000000 
+	Parameter FIND_HIGH bound to: 1'b1 
+INFO: [Synth 8-6155] done synthesizing module 'PRIORITY_ENCODER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/UTILITIES/PRIORITY_ENCODER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'PRIORITY_ENCODER__parameterized0' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/UTILITIES/PRIORITY_ENCODER.SV:2]
+	Parameter WIDTH bound to: 32'sb00000000000000000000010000000000 
+	Parameter FIND_HIGH bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'PRIORITY_ENCODER__parameterized0' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/UTILITIES/PRIORITY_ENCODER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'ORDER_BOOK_L1' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK_L1.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'ORDER_BOOK' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'MARKET_FEATURE_ENGINE' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/STRATEGY/MARKET_FEATURE_ENGINE.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'MARKET_FEATURE_ENGINE' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/STRATEGY/MARKET_FEATURE_ENGINE.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'STRATEGY_CONTROLLER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/STRATEGY/STRATEGY_CONTROLLER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'STRATEGY_CONTROLLER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/STRATEGY/STRATEGY_CONTROLLER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'STRATEGY_ENGINE' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/STRATEGY/STRATEGY_ENGINE.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'STRATEGY_ENGINE' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/STRATEGY/STRATEGY_ENGINE.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'RISK_MANAGER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/RISK_MANAGER.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'INVENTORY_TRACKER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/INVENTORY_TRACKER.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'INVENTORY_TRACKER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/INVENTORY_TRACKER.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'POSITION_MANAGER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/POSITION_MANAGER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'POSITION_MANAGER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/POSITION_MANAGER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'ORDER_VALIDATOR' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/ORDER_VALIDATOR.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'RISK_LIMIT_CHECKER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/RISK_LIMIT_CHECKER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'RISK_LIMIT_CHECKER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/RISK_LIMIT_CHECKER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'ORDER_VALIDATOR' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/ORDER_VALIDATOR.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'RISK_MANAGER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/RISK_MANAGER.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'ORDER_MANAGER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/OUCH/ORDER_MANAGER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'ORDER_MANAGER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/OUCH/ORDER_MANAGER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'ORDER_TRANSMITTER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/NETWORK_TX/ORDER_TRANSMITTER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'AXI_STREAM_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_STREAM_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'AXI_STREAM_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_STREAM_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'AXI_STREAM_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_STREAM_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'AXI_STREAM_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_STREAM_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'AXI_STREAM_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_STREAM_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'OUCH_ENCODER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/OUCH/OUCH_ENCODER.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'OUCH_ENCODER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/OUCH/OUCH_ENCODER.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'SOUPBINTCP_ENGINE' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/NETWORK_TX/SOUPBINTCP_ENGINE.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'SOUPBINTCP_ENGINE' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/NETWORK_TX/SOUPBINTCP_ENGINE.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'TCP_INTERFACE' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/NETWORK_TX/TCP_INTERFACE.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'AXI_STREAM_IF' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_STREAM_IF' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/INTERFACES/AXI_STREAM_IF.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'SKID_BUFFER__parameterized0' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SKID_BUFFER.SV:1]
+	Parameter W bound to: 32'sb00000000000000000000000000001000 
+INFO: [Synth 8-6155] done synthesizing module 'SKID_BUFFER__parameterized0' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SKID_BUFFER.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'TCP_TX_INTERFACE' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/NETWORK_TX/TCP_TX_INTERFACE.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'TCP_TX_INTERFACE' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/NETWORK_TX/TCP_TX_INTERFACE.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'TCP_INTERFACE' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/NETWORK_TX/TCP_INTERFACE.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'TCP_RX_INTERFACE' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/NETWORK_TX/TCP_RX_INTERFACE.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'TCP_RX_INTERFACE' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/NETWORK_TX/TCP_RX_INTERFACE.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'OUCH_DECODER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/OUCH/OUCH_DECODER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'OUCH_DECODER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/OUCH/OUCH_DECODER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'ORDER_TRANSMITTER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/NETWORK_TX/ORDER_TRANSMITTER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'AXI_DMA_INTERFACE' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/DMA/AXI_DMA_INTERFACE.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'AXI_DMA_INTERFACE' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/DMA/AXI_DMA_INTERFACE.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'SYNC_FIFO__parameterized0' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SYNC_FIFO.SV:2]
+	Parameter W bound to: 32'sb00000000000000000000000001000000 
+	Parameter DEPTH bound to: 32'sb00000000000000000000001000000000 
+INFO: [Synth 8-6155] done synthesizing module 'SYNC_FIFO__parameterized0' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SYNC_FIFO.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'SYNC_FIFO__parameterized1' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SYNC_FIFO.SV:2]
+	Parameter W bound to: 32'sb00000000000000000000000000001100 
+	Parameter DEPTH bound to: 32'sb00000000000000000000000000001000 
+INFO: [Synth 8-6155] done synthesizing module 'SYNC_FIFO__parameterized1' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SYNC_FIFO.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'DMA_BUFFER_MANAGER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/DMA/DMA_BUFFER_MANAGER.SV:2]
+	Parameter SLOTS bound to: 32'sb00000000000000000000000000010000 
+INFO: [Synth 8-6155] done synthesizing module 'DMA_BUFFER_MANAGER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/DMA/DMA_BUFFER_MANAGER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'DMA_CONTROLLER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/DMA/DMA_CONTROLLER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'DMA_CONTROLLER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/DMA/DMA_CONTROLLER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'MEMORY_INTERFACE_CONTROLLER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/MEMORY/MEMORY_INTERFACE_CONTROLLER.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'MEMORY_INTERFACE_CONTROLLER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/MEMORY/MEMORY_INTERFACE_CONTROLLER.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'DDR4_CONTROLLER_WRAPPER' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/MEMORY/DDR4_CONTROLLER_WRAPPER.SV:3]
+INFO: [Synth 8-6155] done synthesizing module 'DDR4_CONTROLLER_WRAPPER' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/MEMORY/DDR4_CONTROLLER_WRAPPER.SV:3]
+INFO: [Synth 8-6157] synthesizing module 'MEMORY_INTERFACE' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/MEMORY/MEMORY_INTERFACE.SV:2]
+INFO: [Synth 8-6157] synthesizing module 'SKID_BUFFER__parameterized1' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SKID_BUFFER.SV:1]
+	Parameter W bound to: 32'sb00000000000000000000000000101000 
+INFO: [Synth 8-6155] done synthesizing module 'SKID_BUFFER__parameterized1' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SKID_BUFFER.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'SKID_BUFFER__parameterized2' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SKID_BUFFER.SV:1]
+	Parameter W bound to: 32'sb00000000000000000000000001000001 
+INFO: [Synth 8-6155] done synthesizing module 'SKID_BUFFER__parameterized2' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SKID_BUFFER.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'SKID_BUFFER__parameterized3' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SKID_BUFFER.SV:1]
+	Parameter W bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6155] done synthesizing module 'SKID_BUFFER__parameterized3' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SKID_BUFFER.SV:1]
+INFO: [Synth 8-6157] synthesizing module 'SKID_BUFFER__parameterized4' [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SKID_BUFFER.SV:1]
+	Parameter W bound to: 32'sb00000000000000000000000001000011 
+INFO: [Synth 8-6155] done synthesizing module 'SKID_BUFFER__parameterized4' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/FIFO/SKID_BUFFER.SV:1]
+INFO: [Synth 8-6155] done synthesizing module 'MEMORY_INTERFACE' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/MEMORY/MEMORY_INTERFACE.SV:2]
+INFO: [Synth 8-6155] done synthesizing module 'TOP' (0#1) [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/TOP/TOP.SV:3]
+WARNING: [Synth 8-6014] Unused sequential element e_reg[side] was removed.  [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK_L3.SV:50]
+WARNING: [Synth 8-6014] Unused sequential element e_reg[ref_num] was removed.  [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK_L3.SV:50]
+WARNING: [Synth 8-6014] Unused sequential element e_reg[price] was removed.  [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK_L3.SV:50]
+WARNING: [Synth 8-6014] Unused sequential element e_reg[status] was removed.  [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK_L3.SV:50]
+WARNING: [Synth 8-6014] Unused sequential element carry_reg was removed.  [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/NETWORK_TX/SOUPBINTCP_ENGINE.SV:103]
+WARNING: [Synth 8-7129] Port bresp[0] in module MEMORY_INTERFACE_CONTROLLER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rresp[0] in module MEMORY_INTERFACE_CONTROLLER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rep_addr[6] in module DMA_CONTROLLER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rep_addr[5] in module DMA_CONTROLLER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rep_addr[4] in module DMA_CONTROLLER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rep_addr[3] in module DMA_CONTROLLER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rep_addr[2] in module DMA_CONTROLLER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rep_addr[1] in module DMA_CONTROLLER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rep_addr[0] in module DMA_CONTROLLER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rep\.clk in module AXI_DMA_INTERFACE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.clk in module OUCH_DECODER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.tlast in module TCP_RX_INTERFACE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.tuser in module TCP_RX_INTERFACE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.clk in module TCP_RX_INTERFACE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port m\.clk in module TCP_RX_INTERFACE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.tuser in module TCP_TX_INTERFACE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.clk in module TCP_TX_INTERFACE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx\.clk in module TCP_INTERFACE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rx\.clk in module TCP_INTERFACE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port app\.tuser in module SOUPBINTCP_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port app\.clk in module SOUPBINTCP_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx\.clk in module SOUPBINTCP_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rx\.tuser in module SOUPBINTCP_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rx\.clk in module SOUPBINTCP_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seq_data\.clk in module SOUPBINTCP_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port m\.clk in module OUCH_ENCODER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in\.clk in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][15] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][14] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][13] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][12] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][11] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][10] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][9] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][8] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][7] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][6] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][5] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][4] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][3] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][2] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][1] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsp[reason][0] in module ORDER_MANAGER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port req[short_sale] in module RISK_LIMIT_CHECKER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in\.clk in module ORDER_VALIDATOR is either unconnected or has no load
+WARNING: [Synth 8-7129] Port out\.clk in module ORDER_VALIDATOR is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][31] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][30] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][29] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][28] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][27] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][26] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][25] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][24] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][23] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][22] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][21] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][20] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][19] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][18] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][17] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][16] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][15] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][14] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][13] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][12] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][11] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][10] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][9] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][8] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][7] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][6] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][5] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][4] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][3] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][2] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][1] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][bid_qty][0] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][31] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][30] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][29] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][28] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][27] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][26] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][25] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][24] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][23] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][22] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][21] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][20] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][19] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][18] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][17] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][16] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][15] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][14] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][13] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][12] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][11] in module STRATEGY_ENGINE is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s\.feat[mkt][ask_qty][10] in module STRATEGY_ENGINE is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1949.316 ; gain = 434.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1949.316 ; gain = 434.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1949.316 ; gain = 434.320
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.411 . Memory (MB): peak = 1949.316 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 3 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/SCRIPTS/timing.xdc]
+create_clock: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2075.250 ; gain = 8.832
+INFO: [Timing 38-2] Deriving generated clocks [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/SCRIPTS/timing.xdc:4]
+Finished Parsing XDC File [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/SCRIPTS/timing.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2075.250 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 3 instances were transformed.
+  BUFG => BUFGCE: 2 instances
+  MMCME4_BASE => MMCME4_ADV: 1 instance 
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.286 . Memory (MB): peak = 2075.387 ; gain = 0.137
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 2075.387 ; gain = 560.391
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 2075.387 ; gain = 560.391
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 2075.387 ; gain = 560.391
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'st_reg' in module 'IPV4_PARSER'
+INFO: [Synth 8-802] inferred FSM for state register 'st_reg' in module 'UDP_PARSER'
+INFO: [Synth 8-802] inferred FSM for state register 'st_reg' in module 'MOLDUDP64_DEFRAMER'
+INFO: [Synth 8-802] inferred FSM for state register 'st_reg' in module 'MOLDUDP64_RECOVERY_CONTROLLER'
+INFO: [Synth 8-802] inferred FSM for state register 'st_reg' in module 'ETHERNET_TX'
+INFO: [Synth 8-802] inferred FSM for state register 'st_reg' in module 'ORDER_BOOK_L3'
+INFO: [Synth 8-802] inferred FSM for state register 'st_reg' in module 'STRATEGY_CONTROLLER'
+INFO: [Synth 8-802] inferred FSM for state register 'st_reg' in module 'ORDER_VALIDATOR'
+INFO: [Synth 8-802] inferred FSM for state register 'ts_reg' in module 'SOUPBINTCP_ENGINE'
+INFO: [Synth 8-802] inferred FSM for state register 'st_reg' in module 'TCP_RX_INTERFACE'
+INFO: [Synth 8-802] inferred FSM for state register 'ws_reg' in module 'DMA_CONTROLLER'
+INFO: [Synth 8-802] inferred FSM for state register 'rs_reg' in module 'DMA_CONTROLLER'
+INFO: [Synth 8-802] inferred FSM for state register 'ws_reg' in module 'MEMORY_INTERFACE_CONTROLLER'
+INFO: [Synth 8-802] inferred FSM for state register 'rs_reg' in module 'MEMORY_INTERFACE_CONTROLLER'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                              001 |                               00
+                 iSTATE1 |                              010 |                               01
+                 iSTATE0 |                              100 |                               10
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'st_reg' using encoding 'one-hot' in module 'IPV4_PARSER'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                              001 |                               00
+                 iSTATE1 |                              010 |                               01
+                 iSTATE0 |                              100 |                               10
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'st_reg' using encoding 'one-hot' in module 'UDP_PARSER'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                     HDR |                              000 |                              000
+                    WAIT |                              001 |                              001
+                   LEN_H |                              010 |                              010
+                   LEN_L |                              011 |                              011
+                    DATA |                              100 |                              100
+                   DRAIN |                              101 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'st_reg' using encoding 'sequential' in module 'MOLDUDP64_DEFRAMER'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  NORMAL |                              000 |                              000
+                 REQUEST |                              001 |                              001
+                    WAIT |                              010 |                              010
+               CAUGHT_UP |                              011 |                              011
+                  FAILED |                              100 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'st_reg' using encoding 'sequential' in module 'MOLDUDP64_RECOVERY_CONTROLLER'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                             0001 |                               00
+                   CSUM1 |                             0010 |                               01
+                   CSUM2 |                             0100 |                               10
+                    SEND |                             1000 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'st_reg' using encoding 'one-hot' in module 'ETHERNET_TX'
+INFO: [Synth 8-6904] The RAM "SYNC_FIFO:/mem_reg" of size (depth=32 x width=204) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                             0100 |                             0000
+                  LOOKUP |                             0110 |                             0001
+                  DECIDE |                             0011 |                             0010
+                  PRICE1 |                             0000 |                             0011
+                  PRICE2 |                             0001 |                             0100
+                  PRICE3 |                             0010 |                             0101
+                  INSERT |                             1001 |                             0110
+                    READ |                             0101 |                             0111
+                   APPLY |                             0111 |                             1000
+                    EMIT |                             1000 |                             1001
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'st_reg' using encoding 'sequential' in module 'ORDER_BOOK_L3'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                               01 |                               00
+              ASK_ENGINE |                               11 |                               01
+                SEND_BID |                               10 |                               10
+                SEND_ASK |                               00 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'st_reg' using encoding 'sequential' in module 'STRATEGY_CONTROLLER'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                            00001 |                              000
+                   START |                            00010 |                              001
+                    WAIT |                            00100 |                              010
+                  DECIDE |                            01000 |                              011
+                    SEND |                            10000 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'st_reg' using encoding 'one-hot' in module 'ORDER_VALIDATOR'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 TX_IDLE |                              001 |                               00
+                  TX_HDR |                              010 |                               01
+                  TX_APP |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'ts_reg' using encoding 'one-hot' in module 'SOUPBINTCP_ENGINE'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                   LEN_H |                               00 |                               00
+                   LEN_L |                               01 |                               01
+                    TYPE |                               10 |                               10
+                     PAY |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'st_reg' using encoding 'sequential' in module 'TCP_RX_INTERFACE'
+INFO: [Synth 8-6904] The RAM "SYNC_FIFO__parameterized1:/mem_reg" of size (depth=8 x width=12) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-6904] The RAM "DMA_BUFFER_MANAGER:/len_reg" of size (depth=16 x width=12) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              001 |                               00
+                     CMD |                              010 |                               01
+                    DATA |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'ws_reg' using encoding 'one-hot' in module 'DMA_CONTROLLER'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              001 |                               00
+                     CMD |                              010 |                               01
+                    DATA |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'rs_reg' using encoding 'one-hot' in module 'DMA_CONTROLLER'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 |                               00
+                 iSTATE0 |                               01 |                               01
+                 iSTATE1 |                               10 |                               10
+                 iSTATE2 |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'ws_reg' using encoding 'sequential' in module 'MEMORY_INTERFACE_CONTROLLER'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              001 |                               00
+                    ADDR |                              100 |                               01
+                    DATA |                              010 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'rs_reg' using encoding 'one-hot' in module 'MEMORY_INTERFACE_CONTROLLER'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:43 ; elapsed = 00:00:46 . Memory (MB): peak = 2075.387 ; gain = 560.391
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   64 Bit       Adders := 2     
+	   2 Input   64 Bit       Adders := 1     
+	   3 Input   41 Bit       Adders := 1     
+	   2 Input   41 Bit       Adders := 1     
+	   3 Input   40 Bit       Adders := 4     
+	   2 Input   40 Bit       Adders := 1     
+	   2 Input   33 Bit       Adders := 6     
+	   3 Input   33 Bit       Adders := 1     
+	   3 Input   32 Bit       Adders := 5     
+	   2 Input   32 Bit       Adders := 7     
+	   5 Input   20 Bit       Adders := 1     
+	   2 Input   18 Bit       Adders := 1     
+	   3 Input   17 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 19    
+	   2 Input   14 Bit       Adders := 5     
+	   2 Input   13 Bit       Adders := 1     
+	   2 Input   12 Bit       Adders := 5     
+	   2 Input   11 Bit       Adders := 1     
+	   2 Input   10 Bit       Adders := 9     
+	   3 Input   10 Bit       Adders := 1     
+	   3 Input    9 Bit       Adders := 2     
+	   2 Input    8 Bit       Adders := 10    
+	   2 Input    6 Bit       Adders := 7     
+	   3 Input    6 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 5     
+	   2 Input    4 Bit       Adders := 24    
+	   3 Input    4 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 1     
++---XORs : 
+	   2 Input     10 Bit         XORs := 2     
+	   2 Input      8 Bit         XORs := 2     
+	   2 Input      1 Bit         XORs := 64    
++---Registers : 
+	             1024 Bit    Registers := 2     
+	              544 Bit    Registers := 1     
+	              496 Bit    Registers := 1     
+	              400 Bit    Registers := 2     
+	              392 Bit    Registers := 1     
+	              376 Bit    Registers := 1     
+	              204 Bit    Registers := 1     
+	               80 Bit    Registers := 2     
+	               77 Bit    Registers := 1     
+	               67 Bit    Registers := 2     
+	               65 Bit    Registers := 6     
+	               64 Bit    Registers := 15    
+	               56 Bit    Registers := 4     
+	               48 Bit    Registers := 2     
+	               41 Bit    Registers := 1     
+	               40 Bit    Registers := 7     
+	               33 Bit    Registers := 1     
+	               32 Bit    Registers := 104   
+	               20 Bit    Registers := 1     
+	               18 Bit    Registers := 1     
+	               16 Bit    Registers := 34    
+	               14 Bit    Registers := 5     
+	               13 Bit    Registers := 1     
+	               12 Bit    Registers := 6     
+	               11 Bit    Registers := 1     
+	               10 Bit    Registers := 17    
+	                9 Bit    Registers := 8     
+	                8 Bit    Registers := 28    
+	                6 Bit    Registers := 9     
+	                5 Bit    Registers := 68    
+	                4 Bit    Registers := 29    
+	                3 Bit    Registers := 10    
+	                2 Bit    Registers := 7     
+	                1 Bit    Registers := 147   
++---Multipliers : 
+	              32x32  Multipliers := 2     
+	              26x32  Multipliers := 1     
++---RAMs : 
+	            1232K Bit	(16384 X 77 bit)          RAMs := 1     
+	             260K Bit	(4096 X 65 bit)          RAMs := 4     
+	              72K Bit	(8192 X 9 bit)          RAMs := 1     
+	              32K Bit	(512 X 64 bit)          RAMs := 1     
+	               6K Bit	(32 X 204 bit)          RAMs := 1     
+	               5K Bit	(512 X 10 bit)          RAMs := 1     
+	               1K Bit	(128 X 9 bit)          RAMs := 1     
+	              192 Bit	(16 X 12 bit)          RAMs := 1     
+	               96 Bit	(8 X 12 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input 1024 Bit        Muxes := 4     
+	   4 Input 1024 Bit        Muxes := 2     
+	   2 Input  544 Bit        Muxes := 13    
+	   4 Input  496 Bit        Muxes := 2     
+	   2 Input  400 Bit        Muxes := 4     
+	   2 Input  392 Bit        Muxes := 2     
+	   3 Input  392 Bit        Muxes := 1     
+	   2 Input  376 Bit        Muxes := 3     
+	   2 Input   67 Bit        Muxes := 1     
+	   2 Input   65 Bit        Muxes := 1     
+	  10 Input   64 Bit        Muxes := 1     
+	   2 Input   64 Bit        Muxes := 3     
+	   8 Input   64 Bit        Muxes := 1     
+	   3 Input   56 Bit        Muxes := 2     
+	   2 Input   41 Bit        Muxes := 2     
+	   2 Input   40 Bit        Muxes := 4     
+	   2 Input   32 Bit        Muxes := 104   
+	  10 Input   32 Bit        Muxes := 1     
+	   6 Input   32 Bit        Muxes := 6     
+	   3 Input   32 Bit        Muxes := 2     
+	   4 Input   20 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 26    
+	   4 Input   16 Bit        Muxes := 3     
+	   6 Input   16 Bit        Muxes := 4     
+	  14 Input   16 Bit        Muxes := 3     
+	   2 Input   14 Bit        Muxes := 6     
+	   2 Input   13 Bit        Muxes := 3     
+	  14 Input   13 Bit        Muxes := 1     
+	   2 Input   12 Bit        Muxes := 6     
+	   2 Input   11 Bit        Muxes := 4     
+	   3 Input   11 Bit        Muxes := 1     
+	   2 Input   10 Bit        Muxes := 9     
+	  10 Input   10 Bit        Muxes := 2     
+	   2 Input    9 Bit        Muxes := 2     
+	   3 Input    9 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 207   
+	   5 Input    8 Bit        Muxes := 2     
+	   6 Input    8 Bit        Muxes := 1     
+	   3 Input    7 Bit        Muxes := 1     
+	   2 Input    7 Bit        Muxes := 1     
+	   7 Input    7 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 10    
+	   3 Input    6 Bit        Muxes := 1     
+	   4 Input    6 Bit        Muxes := 1     
+	   5 Input    5 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 5     
+	   4 Input    5 Bit        Muxes := 1     
+	  21 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 83    
+	  10 Input    3 Bit        Muxes := 2     
+	   6 Input    3 Bit        Muxes := 3     
+	   2 Input    3 Bit        Muxes := 34    
+	   4 Input    3 Bit        Muxes := 2     
+	   3 Input    3 Bit        Muxes := 2     
+	   8 Input    3 Bit        Muxes := 1     
+	   5 Input    2 Bit        Muxes := 3     
+	   2 Input    2 Bit        Muxes := 25    
+	  10 Input    2 Bit        Muxes := 1     
+	   6 Input    2 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 3     
+	   5 Input    1 Bit        Muxes := 11    
+	   2 Input    1 Bit        Muxes := 362   
+	   4 Input    1 Bit        Muxes := 28    
+	  10 Input    1 Bit        Muxes := 24    
+	   3 Input    1 Bit        Muxes := 15    
+	   6 Input    1 Bit        Muxes := 30    
+	  14 Input    1 Bit        Muxes := 6     
+	   8 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1728 (col length:144)
+BRAMs: 624 (col length: RAMB18 144 RAMB36 72)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP bpx0, operation Mode is: C+A*(B:0x64).
+DSP Report: operator bpx0 is absorbed into DSP bpx0.
+DSP Report: operator bpx1 is absorbed into DSP bpx0.
+DSP Report: Generating DSP apx0, operation Mode is: C+A*(B:0x64).
+DSP Report: operator apx0 is absorbed into DSP apx0.
+DSP Report: operator apx1 is absorbed into DSP apx0.
+INFO: [Synth 8-12192] Not enough pipeline registers after wide multiplier. Pipeline registers present is 1. Recommended levels of pipeline registers is 2. [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK_L3.SV:93]
+DSP Report: Generating DSP prod0, operation Mode is: (A:0x28f5c29)*B.
+DSP Report: operator prod0 is absorbed into DSP prod0.
+DSP Report: operator prod0 is absorbed into DSP prod0.
+DSP Report: Generating DSP prod0, operation Mode is: (PCIN>>17)+(A:0x28f5c29)*B.
+DSP Report: operator prod0 is absorbed into DSP prod0.
+DSP Report: operator prod0 is absorbed into DSP prod0.
+DSP Report: Generating DSP st3, operation Mode is: A*(B:0x64).
+DSP Report: operator st3 is absorbed into DSP st3.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[15]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[14]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[13]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[12]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[11]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[10]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[9]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[8]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[7]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[6]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[5]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[4]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[3]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[2]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[1]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[0]) is unused and will be removed from module PRICE_LEVEL__1.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[15]) is unused and will be removed from module PRICE_LEVEL.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[14]) is unused and will be removed from module PRICE_LEVEL.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[13]) is unused and will be removed from module PRICE_LEVEL.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[12]) is unused and will be removed from module PRICE_LEVEL.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[11]) is unused and will be removed from module PRICE_LEVEL.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[10]) is unused and will be removed from module PRICE_LEVEL.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[9]) is unused and will be removed from module PRICE_LEVEL.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[8]) is unused and will be removed from module PRICE_LEVEL.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[7]) is unused and will be removed from module PRICE_LEVEL.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[6]) is unused and will be removed from module PRICE_LEVEL.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[5]) is unused and will be removed from module PRICE_LEVEL.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[4]) is unused and will be removed from module PRICE_LEVEL.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[3]) is unused and will be removed from module PRICE_LEVEL.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[2]) is unused and will be removed from module PRICE_LEVEL.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[1]) is unused and will be removed from module PRICE_LEVEL.
+WARNING: [Synth 8-3332] Sequential element (rd_qty0_reg[0]) is unused and will be removed from module PRICE_LEVEL.
+INFO: [Synth 8-5546] ROM "need" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "need" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "u_otx/u_rx/len" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[4]' (FDCE) to 'u_otx/u_soup/hdr_reg[5]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[6]' (FDCE) to 'u_otx/u_soup/hdr_reg[7]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[7] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[0]' (FDCE) to 'u_otx/u_enc/sr_reg[1]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[1]' (FDCE) to 'u_otx/u_enc/sr_reg[2]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[2]' (FDCE) to 'u_otx/u_enc/sr_reg[3]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[3]' (FDCE) to 'u_otx/u_enc/sr_reg[4]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[4]' (FDCE) to 'u_otx/u_enc/sr_reg[5]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[5]' (FDCE) to 'u_otx/u_enc/sr_reg[6]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[6]' (FDCE) to 'u_otx/u_enc/sr_reg[7]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_tcp/u_rx/skid_reg[6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_tcp/u_rx/skid_reg[4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_tcp/u_rx/skid_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_tcp/u_rx/skid_reg[3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_tcp/u_rx/skid_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_tcp/u_rx/skid_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_tcp/u_rx/skid_reg[5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_tcp/u_rx/skid_reg[7] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/msg_len_reg[14]' (FDCE) to 'u_otx/u_enc/msg_len_reg[15]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/msg_len_reg[13]' (FDCE) to 'u_otx/u_enc/msg_len_reg[15]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/msg_len_reg[12]' (FDCE) to 'u_otx/u_enc/msg_len_reg[15]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/msg_len_reg[11]' (FDCE) to 'u_otx/u_enc/msg_len_reg[15]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/msg_len_reg[10]' (FDCE) to 'u_otx/u_enc/msg_len_reg[15]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/msg_len_reg[9]' (FDCE) to 'u_otx/u_enc/msg_len_reg[15]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/msg_len_reg[8]' (FDCE) to 'u_otx/u_enc/msg_len_reg[15]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/msg_len_reg[7]' (FDCE) to 'u_otx/u_enc/msg_len_reg[15]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/msg_len_reg[6]' (FDCE) to 'u_otx/u_enc/msg_len_reg[15]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/msg_len_reg[4]' (FDCE) to 'u_otx/u_enc/msg_len_reg[15]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/msg_len_reg[1]' (FDCE) to 'u_otx/u_enc/msg_len_reg[0]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/msg_len_reg[15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_tcp/u_rx/skid_v_reg )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[14]' (FDCE) to 'u_otx/u_soup/hdr_reg[15]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[7]' (FDCE) to 'u_otx/u_soup/hdr_reg[15]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[15] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[7]' (FDCE) to 'u_otx/u_enc/sr_reg[8]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[8]' (FDCE) to 'u_otx/u_enc/sr_reg[9]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[9]' (FDCE) to 'u_otx/u_enc/sr_reg[10]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[10]' (FDCE) to 'u_otx/u_enc/sr_reg[11]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[11]' (FDCE) to 'u_otx/u_enc/sr_reg[12]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[12]' (FDCE) to 'u_otx/u_enc/sr_reg[13]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[13]' (FDCE) to 'u_otx/u_enc/sr_reg[14]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[14]' (FDCE) to 'u_otx/u_enc/sr_reg[15]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[15] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[22]' (FDCE) to 'u_otx/u_soup/hdr_reg[23]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[15]' (FDCE) to 'u_otx/u_soup/hdr_reg[23]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[23] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[15]' (FDCE) to 'u_otx/u_enc/sr_reg[16]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[16]' (FDCE) to 'u_otx/u_enc/sr_reg[17]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[17]' (FDCE) to 'u_otx/u_enc/sr_reg[18]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[18]' (FDCE) to 'u_otx/u_enc/sr_reg[19]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[19]' (FDCE) to 'u_otx/u_enc/sr_reg[20]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[20]' (FDCE) to 'u_otx/u_enc/sr_reg[22]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[22]' (FDCE) to 'u_otx/u_enc/sr_reg[23]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[23] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[30]' (FDCE) to 'u_otx/u_soup/hdr_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[23]' (FDCE) to 'u_otx/u_soup/hdr_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[31] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[23]' (FDCE) to 'u_otx/u_enc/sr_reg[24]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[24]' (FDCE) to 'u_otx/u_enc/sr_reg[25]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[25]' (FDCE) to 'u_otx/u_enc/sr_reg[26]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[26]' (FDCE) to 'u_otx/u_enc/sr_reg[27]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[27]' (FDCE) to 'u_otx/u_enc/sr_reg[28]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[28]' (FDCE) to 'u_otx/u_enc/sr_reg[30]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[30]' (FDCE) to 'u_otx/u_enc/sr_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[31] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[38]' (FDCE) to 'u_otx/u_soup/hdr_reg[39]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[31]' (FDCE) to 'u_otx/u_soup/hdr_reg[39]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[39] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[31]' (FDCE) to 'u_otx/u_enc/sr_reg[32]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[32]' (FDCE) to 'u_otx/u_enc/sr_reg[33]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[33]' (FDCE) to 'u_otx/u_enc/sr_reg[34]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[34]' (FDCE) to 'u_otx/u_enc/sr_reg[35]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[35]' (FDCE) to 'u_otx/u_enc/sr_reg[36]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[36]' (FDCE) to 'u_otx/u_enc/sr_reg[38]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[38]' (FDCE) to 'u_otx/u_enc/sr_reg[39]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[39] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[46]' (FDCE) to 'u_otx/u_soup/hdr_reg[47]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[39]' (FDCE) to 'u_otx/u_soup/hdr_reg[47]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[47] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[39]' (FDCE) to 'u_otx/u_enc/sr_reg[40]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[40]' (FDCE) to 'u_otx/u_enc/sr_reg[41]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[41]' (FDCE) to 'u_otx/u_enc/sr_reg[42]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[42]' (FDCE) to 'u_otx/u_enc/sr_reg[43]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[43]' (FDCE) to 'u_otx/u_enc/sr_reg[44]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[44]' (FDCE) to 'u_otx/u_enc/sr_reg[46]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[46]' (FDCE) to 'u_otx/u_enc/sr_reg[47]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[47] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[54]' (FDCE) to 'u_otx/u_soup/hdr_reg[55]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[47]' (FDCE) to 'u_otx/u_soup/hdr_reg[55]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[55] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[47]' (FDCE) to 'u_otx/u_enc/sr_reg[48]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[48]' (FDCE) to 'u_otx/u_enc/sr_reg[49]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[49]' (FDCE) to 'u_otx/u_enc/sr_reg[50]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[50]' (FDCE) to 'u_otx/u_enc/sr_reg[51]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[51]' (FDCE) to 'u_otx/u_enc/sr_reg[52]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[52]' (FDCE) to 'u_otx/u_enc/sr_reg[54]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[54]' (FDCE) to 'u_otx/u_enc/sr_reg[55]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[55] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[62]' (FDCE) to 'u_otx/u_soup/hdr_reg[63]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[55]' (FDCE) to 'u_otx/u_soup/hdr_reg[63]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[63] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[55]' (FDCE) to 'u_otx/u_enc/sr_reg[56]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[56]' (FDCE) to 'u_otx/u_enc/sr_reg[57]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[57]' (FDCE) to 'u_otx/u_enc/sr_reg[58]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[58]' (FDCE) to 'u_otx/u_enc/sr_reg[59]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[59]' (FDCE) to 'u_otx/u_enc/sr_reg[60]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[60]' (FDCE) to 'u_otx/u_enc/sr_reg[62]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[62]' (FDCE) to 'u_otx/u_enc/sr_reg[63]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[63] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[21]' (FDCE) to 'u_otx/u_enc/sr_reg[66]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[70]' (FDCE) to 'u_otx/u_soup/hdr_reg[71]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[63]' (FDCE) to 'u_otx/u_soup/hdr_reg[71]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[71] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[63]' (FDCE) to 'u_otx/u_enc/sr_reg[64]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[64]' (FDCE) to 'u_otx/u_enc/sr_reg[65]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[65]' (FDCE) to 'u_otx/u_enc/sr_reg[68]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[66]' (FDCE) to 'u_otx/u_enc/sr_reg[67]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[67]' (FDCE) to 'u_otx/u_enc/sr_reg[70]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[68]' (FDCE) to 'u_otx/u_enc/sr_reg[71]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[71] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[29]' (FDCE) to 'u_otx/u_enc/sr_reg[74]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[78]' (FDCE) to 'u_otx/u_soup/hdr_reg[79]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_soup/hdr_reg[71]' (FDCE) to 'u_otx/u_soup/hdr_reg[79]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[79] )
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[70]' (FDCE) to 'u_otx/u_enc/sr_reg[76]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[71]' (FDCE) to 'u_otx/u_enc/sr_reg[72]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[72]' (FDCE) to 'u_otx/u_enc/sr_reg[73]'
+INFO: [Synth 8-3886] merging instance 'u_otx/u_enc/sr_reg[73]' (FDCE) to 'u_otx/u_enc/sr_reg[79]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[79] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[87] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[87] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[95] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[95] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[103] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[103] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[111] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[111] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[119] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[119] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[127] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[127] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[135] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[135] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[143] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[143] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[151] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[151] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_soup/hdr_reg[159] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[159] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\u_otx/u_enc/sr_reg[167] )
+INFO: [Synth 8-5546] ROM "version" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "total_len" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ident" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "flags" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "frag_offset" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ttl" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "protocol" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "hdr_checksum" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "src_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "dst_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "version" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "total_len" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ident" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "flags" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "frag_offset" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ttl" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "protocol" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "hdr_checksum" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "src_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "dst_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-12192] Not enough pipeline registers after wide multiplier. Pipeline registers present is 1. Recommended levels of pipeline registers is 4. [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/POSITION_MANAGER.SV:19]
+DSP Report: Generating DSP exposure0, operation Mode is: A*B.
+DSP Report: operator exposure0 is absorbed into DSP exposure0.
+DSP Report: operator exposure0 is absorbed into DSP exposure0.
+DSP Report: Generating DSP exposure0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator exposure0 is absorbed into DSP exposure0.
+DSP Report: operator exposure0 is absorbed into DSP exposure0.
+DSP Report: Generating DSP exposure0, operation Mode is: A*B.
+DSP Report: operator exposure0 is absorbed into DSP exposure0.
+DSP Report: operator exposure0 is absorbed into DSP exposure0.
+DSP Report: Generating DSP exposure0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator exposure0 is absorbed into DSP exposure0.
+DSP Report: operator exposure0 is absorbed into DSP exposure0.
+INFO: [Synth 8-12192] Not enough pipeline registers after wide multiplier. Pipeline registers present is 1. Recommended levels of pipeline registers is 4. [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/RISK_LIMIT_CHECKER.SV:37]
+DSP Report: Generating DSP u_chk/notional0, operation Mode is: A*B.
+DSP Report: operator u_chk/notional0 is absorbed into DSP u_chk/notional0.
+DSP Report: operator u_chk/notional0 is absorbed into DSP u_chk/notional0.
+DSP Report: Generating DSP u_chk/notional0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator u_chk/notional0 is absorbed into DSP u_chk/notional0.
+DSP Report: operator u_chk/notional0 is absorbed into DSP u_chk/notional0.
+DSP Report: Generating DSP u_chk/notional0, operation Mode is: A*B.
+DSP Report: operator u_chk/notional0 is absorbed into DSP u_chk/notional0.
+DSP Report: operator u_chk/notional0 is absorbed into DSP u_chk/notional0.
+DSP Report: Generating DSP u_chk/notional0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator u_chk/notional0 is absorbed into DSP u_chk/notional0.
+DSP Report: operator u_chk/notional0 is absorbed into DSP u_chk/notional0.
+INFO: [Synth 8-6904] The RAM "u_bufs/len_reg" of size (depth=16 x width=12) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-6904] The RAM "u_bufs/len_reg" of size (depth=16 x width=12) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_rec/\req_count_reg[15] )
+WARNING: [Synth 8-3332] Sequential element (FSM_onehot_st_reg[2]) is unused and will be removed from module IPV4_PARSER.
+WARNING: [Synth 8-3332] Sequential element (FSM_onehot_st_reg[2]) is unused and will be removed from module UDP_PARSER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[47]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[46]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[45]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[44]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[43]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[42]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[41]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[40]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[39]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[38]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[37]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[36]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[35]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[34]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[33]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[32]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[31]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[30]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[29]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[28]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[27]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[26]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[25]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[24]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[23]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[22]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[21]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[20]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[19]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[18]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[17]) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[47]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[46]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[45]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[44]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[43]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[42]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[41]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[40]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[39]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[38]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[37]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[36]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[35]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[34]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[33]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[32]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[31]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[30]__0) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[47]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[46]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[45]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[44]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[43]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[42]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[41]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[40]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[39]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[38]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[37]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[36]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[35]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[34]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[33]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[32]__1) is unused and will be removed from module RISK_MANAGER.
+WARNING: [Synth 8-3332] Sequential element (u_pos/exposure_reg[31]__1) is unused and will be removed from module RISK_MANAGER.
+INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-6904] The RAM "u_lenfifo/mem_reg" of size (depth=8 x width=12) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-6904] The RAM "u_ictl/u_q/mem_reg" of size (depth=32 x width=204) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-5587] ROM size for "itch_len" is below threshold of ROM address width. It will be mapped to LUTs
+INFO: [Synth 8-5587] ROM size for "itch_len" is below threshold of ROM address width. It will be mapped to LUTs
+INFO: [Synth 8-6904] The RAM "u_lenfifo/mem_reg" of size (depth=8 x width=12) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+RAM ("u_capfifo/mem_reg") is too shallow (depth = 512) to use URAM. Choosing BRAM instead of URAM 
+INFO: [Synth 8-6904] The RAM "u_ictl/u_q/mem_reg" of size (depth=32 x width=204) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:32 ; elapsed = 00:02:58 . Memory (MB): peak = 2075.387 ; gain = 560.391
+---------------------------------------------------------------------------------
+ Sort Area is TOP__GCB1 exposure0_0 : 0 0 : 3101 5879 : Used 1 time 0
+ Sort Area is TOP__GCB1 exposure0_0 : 0 1 : 2778 5879 : Used 1 time 0
+ Sort Area is TOP__GCB1 u_chk/notional0_6 : 0 0 : 3101 5879 : Used 1 time 0
+ Sort Area is TOP__GCB1 u_chk/notional0_6 : 0 1 : 2778 5879 : Used 1 time 0
+ Sort Area is TOP__GCB1 exposure0_3 : 0 0 : 2759 5418 : Used 1 time 0
+ Sort Area is TOP__GCB1 exposure0_3 : 0 1 : 2659 5418 : Used 1 time 0
+ Sort Area is TOP__GCB1 u_chk/notional0_7 : 0 0 : 2759 5418 : Used 1 time 0
+ Sort Area is TOP__GCB1 u_chk/notional0_7 : 0 1 : 2659 5418 : Used 1 time 0
+ Sort Area is ORDER_BOOK__GB1 prod0_0 : 0 0 : 2704 4717 : Used 1 time 0
+ Sort Area is ORDER_BOOK__GB1 prod0_0 : 0 1 : 2013 4717 : Used 1 time 0
+ Sort Area is ORDER_BOOK_L1 apx0_2 : 0 0 : 216 216 : Used 1 time 0
+ Sort Area is ORDER_BOOK_L1 bpx0_0 : 0 0 : 216 216 : Used 1 time 0
+ Sort Area is ORDER_BOOK__GB1 st3_3 : 0 0 : 121 121 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++----------------+------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|Module Name     | RTL Object                   | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | Cascade Heights | 
++----------------+------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|ORDER_BOOK__GB1 | u_l3/u_hash/g_way[3].mem_reg | 4 K x 65(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 7      | 4,2,1,1         | 
+|ORDER_BOOK__GB1 | u_l3/u_hash/g_way[0].mem_reg | 4 K x 65(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 7      | 4,2,1,1         | 
+|ORDER_BOOK__GB1 | u_l3/u_hash/g_way[1].mem_reg | 4 K x 65(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 7      | 4,2,1,1         | 
+|ORDER_BOOK__GB1 | u_l3/u_hash/g_way[2].mem_reg | 4 K x 65(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 7      | 4,2,1,1         | 
+|ORDER_BOOK__GB1 | u_l3/u_entry/mem_reg         | 16 K x 77(READ_FIRST)  | W | R |                        |   |   | Port A           | 1      | 34     | 8,8,8,8,2,1     | 
+|u_rxcdc         | mem_reg                      | 512 x 10(WRITE_FIRST)  |   | R | 512 x 10(NO_CHANGE)    | W |   | Port A and B     | 1      | 0      | 1               | 
+|u_frames        | mem_reg                      | 8 K x 9(READ_FIRST)    | W |   | 8 K x 9(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 2               | 
+|u_txcdc         | mem_reg                      | 128 x 9(WRITE_FIRST)   |   | R | 128 x 9(NO_CHANGE)     | W |   | Port A and B     | 1      | 0      | 1               | 
+|u_capfifo       | mem_reg                      | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      |                 | 
++----------------+------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++-------------+-------------+----------------+----------------------+----------------+
+|Module Name  | RTL Object  | Inference      | Size (Depth x Width) | Primitives     | 
++-------------+-------------+----------------+----------------------+----------------+
+|\u_l2/u_bid  | mem_reg     | User Attribute | 1 K x 56             | RAM64M8 x 384  | 
+|\u_l2/u_ask  | mem_reg     | User Attribute | 1 K x 56             | RAM64M8 x 384  | 
+|u_bufs       | len_reg     | Implied        | 16 x 12              | RAM32M16 x 1   | 
+|u_lenfifo    | mem_reg     | Implied        | 8 x 12               | RAM32M16 x 1   | 
+|u_ictl       | u_q/mem_reg | Implied        | 32 x 204             | RAM32M16 x 15  | 
++-------------+-------------+----------------+----------------------+----------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++-----------------+----------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name      | DSP Mapping                | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-----------------+----------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|ORDER_BOOK_L1    | C+A*(B:0x64)               | 10     | 7      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ORDER_BOOK_L1    | C+A*(B:0x64)               | 10     | 7      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ORDER_BOOK_L3    | (A:0x28f5c29)*B            | 27     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ORDER_BOOK_L3    | (PCIN>>17)+(A:0x28f5c29)*B | 27     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ORDER_BOOK_L3    | A*(B:0x64)                 | 10     | 7      | -      | -      | 17     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|POSITION_MANAGER | A*B                        | 18     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|POSITION_MANAGER | (PCIN>>17)+A*B             | 16     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|POSITION_MANAGER | A*B                        | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|POSITION_MANAGER | (PCIN>>17)+A*B             | 18     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ORDER_VALIDATOR  | A*B                        | 18     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ORDER_VALIDATOR  | (PCIN>>17)+A*B             | 16     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ORDER_VALIDATOR  | A*B                        | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ORDER_VALIDATOR  | (PCIN>>17)+A*B             | 18     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++-----------------+----------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:49 ; elapsed = 00:03:21 . Memory (MB): peak = 2689.469 ; gain = 1174.473
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5582] The block RAM "TOP/u_l3/u_hash/g_way[3].mem_reg" originally mapped as a shallow cascade chain, is remapped into deep block RAM for following reason(s): The timing constraints suggest that the chosen mapping will yield better timing results.
+INFO: [Synth 8-5582] The block RAM "TOP/u_l3/u_hash/g_way[0].mem_reg" originally mapped as a shallow cascade chain, is remapped into deep block RAM for following reason(s): The timing constraints suggest that the chosen mapping will yield better timing results.
+INFO: [Synth 8-5582] The block RAM "TOP/u_l3/u_hash/g_way[1].mem_reg" originally mapped as a shallow cascade chain, is remapped into deep block RAM for following reason(s): The timing constraints suggest that the chosen mapping will yield better timing results.
+INFO: [Synth 8-5582] The block RAM "TOP/u_l3/u_hash/g_way[2].mem_reg" originally mapped as a shallow cascade chain, is remapped into deep block RAM for following reason(s): The timing constraints suggest that the chosen mapping will yield better timing results.
+INFO: [Synth 8-5582] The block RAM "TOP/u_l3/u_entry/mem_reg" originally mapped as a shallow cascade chain, is remapped into deep block RAM for following reason(s): The timing constraints suggest that the chosen mapping will yield better timing results.
+INFO: [Synth 8-5582] The block RAM "i_2/u_frames/mem_reg" originally mapped as a shallow cascade chain, is remapped into deep block RAM for following reason(s): The timing constraints suggest that the chosen mapping will yield better timing results.
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:02:11 ; elapsed = 00:03:44 . Memory (MB): peak = 2808.191 ; gain = 1293.195
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++-------------+------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|Module Name  | RTL Object                   | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | Cascade Heights | 
++-------------+------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|TOP          | u_l3/u_hash/g_way[3].mem_reg | 4 K x 65(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 7      |                 | 
+|TOP          | u_l3/u_hash/g_way[0].mem_reg | 4 K x 65(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 7      |                 | 
+|TOP          | u_l3/u_hash/g_way[1].mem_reg | 4 K x 65(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 7      |                 | 
+|TOP          | u_l3/u_hash/g_way[2].mem_reg | 4 K x 65(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 7      |                 | 
+|TOP          | u_l3/u_entry/mem_reg         | 16 K x 77(READ_FIRST)  | W | R |                        |   |   | Port A           | 1      | 38     |                 | 
+|u_rxcdc      | mem_reg                      | 512 x 10(WRITE_FIRST)  |   | R | 512 x 10(NO_CHANGE)    | W |   | Port A and B     | 1      | 0      | 1               | 
+|i_2/u_frames | mem_reg                      | 8 K x 9(READ_FIRST)    | W |   | 8 K x 9(WRITE_FIRST)   |   | R | Port A and B     | 1      | 2      |                 | 
+|u_txcdc      | mem_reg                      | 128 x 9(WRITE_FIRST)   |   | R | 128 x 9(NO_CHANGE)     | W |   | Port A and B     | 1      | 0      | 1               | 
+|u_capfifo    | mem_reg                      | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      |                 | 
++-------------+------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+
+
+Distributed RAM: Final Mapping Report
++-------------+-------------+----------------+----------------------+----------------+
+|Module Name  | RTL Object  | Inference      | Size (Depth x Width) | Primitives     | 
++-------------+-------------+----------------+----------------------+----------------+
+|\u_l2/u_bid  | mem_reg     | User Attribute | 1 K x 56             | RAM64M8 x 384  | 
+|\u_l2/u_ask  | mem_reg     | User Attribute | 1 K x 56             | RAM64M8 x 384  | 
+|u_bufs       | len_reg     | Implied        | 16 x 12              | RAM32M16 x 1   | 
+|u_lenfifo    | mem_reg     | Implied        | 8 x 12               | RAM32M16 x 1   | 
+|u_ictl       | u_q/mem_reg | Implied        | 32 x 204             | RAM32M16 x 15  | 
++-------------+-------------+----------------+----------------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK_L3.SV:66]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK_L3.SV:66]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/ORDER_BOOK/ORDER_BOOK_L3.SV:66]
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[3].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[3].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[3].mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[3].mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[3].mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[3].mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[3].mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[3].mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[0].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[0].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[0].mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[0].mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[0].mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[0].mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[0].mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[0].mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[1].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[1].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[1].mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[1].mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[1].mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[1].mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[1].mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[1].mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[2].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[2].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[2].mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[2].mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[2].mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[2].mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[2].mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_hash/g_way[2].mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_9 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_10 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_11 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_12 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_13 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_14 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_15 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_32 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_33 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_34 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_35 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_36 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_37 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_booki_0/u_book/u_l3/u_entry/mem_reg_38 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/POSITION_MANAGER.SV:15]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/POSITION_MANAGER.SV:15]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/RISK_LIMIT_CHECKER.SV:29]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/RISK_LIMIT_CHECKER.SV:29]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/ORDER_VALIDATOR.SV:31]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/ORDER_VALIDATOR.SV:31]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/ORDER_VALIDATOR.SV:31]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/RTL/RISK/ORDER_VALIDATOR.SV:31]
+INFO: [Synth 8-7052] The timing for the instance i_2/u_rxcdc/mem_reg_bram_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_2/u_frames/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_2/u_frames/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_2/u_frames/mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_2/u_txcdc/mem_reg_bram_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_2/u_capfifo/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:19 ; elapsed = 00:04:32 . Memory (MB): peak = 2808.191 ; gain = 1293.195
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[3].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[3].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[3].mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[3].mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[3].mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[3].mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[3].mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[3].mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[0].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[0].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[0].mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[0].mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[0].mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[0].mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[0].mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[0].mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[1].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[1].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[1].mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[1].mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[1].mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[1].mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[1].mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[1].mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[2].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[2].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[2].mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[2].mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[2].mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[2].mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[2].mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_hash/g_way[2].mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_entry/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_entry/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_entry/mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_entry/mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_entry/mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_entry/mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_book/u_l3/u_entry/mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Common 17-14] Message 'Synth 8-7052' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:31 ; elapsed = 00:04:48 . Memory (MB): peak = 2958.859 ; gain = 1443.863
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:31 ; elapsed = 00:04:48 . Memory (MB): peak = 2958.859 ; gain = 1443.863
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:36 ; elapsed = 00:04:54 . Memory (MB): peak = 2975.086 ; gain = 1460.090
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:37 ; elapsed = 00:04:54 . Memory (MB): peak = 2975.086 ; gain = 1460.090
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:39 ; elapsed = 00:04:56 . Memory (MB): peak = 2975.086 ; gain = 1460.090
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:39 ; elapsed = 00:04:57 . Memory (MB): peak = 2975.086 ; gain = 1460.090
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++-----------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name      | DSP Mapping     | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-----------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|ORDER_BOOK_L1    | (C+A*B)'        | 10     | 7      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|ORDER_BOOK_L1    | (C+A*B)'        | 10     | 7      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|ORDER_BOOK_L3    | A*B             | 26     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ORDER_BOOK_L3    | (PCIN>>17+A*B)' | 0      | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|ORDER_BOOK_L3    | A*B             | 10     | 7      | -      | -      | 17     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|POSITION_MANAGER | A*B             | 17     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|POSITION_MANAGER | (PCIN>>17+A*B)' | 15     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|POSITION_MANAGER | A*B             | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|POSITION_MANAGER | (PCIN>>17+A*B)' | 17     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|ORDER_VALIDATOR  | A*B             | 17     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ORDER_VALIDATOR  | (PCIN>>17+A*B)' | 15     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|ORDER_VALIDATOR  | A*B             | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ORDER_VALIDATOR  | (PCIN>>17+A*B)' | 0      | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 1    | 
++-----------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |BUFG            |     2|
+|2     |CARRY8          |   348|
+|3     |DSP_ALU         |    13|
+|4     |DSP_A_B_DATA    |    13|
+|5     |DSP_C_DATA      |    13|
+|7     |DSP_MULTIPLIER  |    13|
+|8     |DSP_M_DATA      |    13|
+|9     |DSP_OUTPUT      |    13|
+|11    |DSP_PREADD      |    13|
+|12    |DSP_PREADD_DATA |    13|
+|13    |LUT1            |   178|
+|14    |LUT2            |  1901|
+|15    |LUT3            |  1753|
+|16    |LUT4            |  2560|
+|17    |LUT5            |  4039|
+|18    |LUT6            |  5241|
+|19    |MMCME4_BASE     |     1|
+|20    |MUXF7           |   829|
+|21    |MUXF8           |   248|
+|22    |RAM32M16        |    17|
+|23    |RAM64M8         |   704|
+|24    |RAMB18E2        |     8|
+|28    |RAMB36E2        |    53|
+|32    |FDCE            | 10620|
+|33    |FDPE            |    23|
+|34    |FDRE            |   400|
++------+----------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:39 ; elapsed = 00:04:57 . Memory (MB): peak = 2975.086 ; gain = 1460.090
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 240 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:12 ; elapsed = 00:05:10 . Memory (MB): peak = 2975.145 ; gain = 1334.078
+Synthesis Optimization Complete : Time (s): cpu = 00:02:41 ; elapsed = 00:05:24 . Memory (MB): peak = 2975.145 ; gain = 1460.148
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.801 . Memory (MB): peak = 2975.145 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 2162 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 2 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 2975.145 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 737 instances were transformed.
+  BUFG => BUFGCE: 2 instances
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 13 instances
+  MMCME4_BASE => MMCME4_ADV: 1 instance 
+  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 17 instances
+  RAM64M8 => RAM64M8 (RAMD64E(x8)): 704 instances
+
+Synth Design complete | Checksum: be8daae8
+INFO: [Common 17-83] Releasing license: Synthesis
+529 Infos, 217 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:03:05 ; elapsed = 00:06:01 . Memory (MB): peak = 2975.145 ; gain = 2640.441
+Write ShapeDB Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.117 . Memory (MB): peak = 2975.145 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/hilay/Desktop/QUANT_RTL/VIVADO/work/gui/gui.runs/synth_1/TOP.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file TOP_utilization_synth.rpt -pb TOP_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 17 10:56:29 2026...

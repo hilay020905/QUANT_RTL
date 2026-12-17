@@ -1,0 +1,3 @@
+VTB_TCP_RX_INTERFACE__DepSet_h6960b221__0__Slow.o: \
+ VTB_TCP_RX_INTERFACE__DepSet_h6960b221__0__Slow.cpp VTB__pch.h \
+ VTB_TCP_RX_INTERFACE.h VTB__Syms.h

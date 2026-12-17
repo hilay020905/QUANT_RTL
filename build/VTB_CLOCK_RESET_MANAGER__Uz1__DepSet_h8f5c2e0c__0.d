@@ -1,0 +1,3 @@
+VTB_CLOCK_RESET_MANAGER__Uz1__DepSet_h8f5c2e0c__0.o: \
+ VTB_CLOCK_RESET_MANAGER__Uz1__DepSet_h8f5c2e0c__0.cpp VTB__pch.h \
+ VTB_CLOCK_RESET_MANAGER__Uz1.h VTB__Syms.h

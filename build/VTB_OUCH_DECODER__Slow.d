@@ -1,0 +1,2 @@
+VTB_OUCH_DECODER__Slow.o: VTB_OUCH_DECODER__Slow.cpp VTB__pch.h \
+ VTB_OUCH_DECODER.h VTB__Syms.h

@@ -1,0 +1,2 @@
+VTB_CLOCK_ENABLE__D7d0__Slow.o: VTB_CLOCK_ENABLE__D7d0__Slow.cpp \
+ VTB__pch.h VTB_CLOCK_ENABLE__D7d0.h VTB__Syms.h

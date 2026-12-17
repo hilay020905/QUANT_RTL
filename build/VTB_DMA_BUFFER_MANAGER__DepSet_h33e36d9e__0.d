@@ -1,0 +1,3 @@
+VTB_DMA_BUFFER_MANAGER__DepSet_h33e36d9e__0.o: \
+ VTB_DMA_BUFFER_MANAGER__DepSet_h33e36d9e__0.cpp VTB__pch.h \
+ VTB_DMA_BUFFER_MANAGER.h VTB__Syms.h

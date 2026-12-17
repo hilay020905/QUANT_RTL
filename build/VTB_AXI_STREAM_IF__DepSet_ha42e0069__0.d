@@ -1,0 +1,3 @@
+VTB_AXI_STREAM_IF__DepSet_ha42e0069__0.o: \
+ VTB_AXI_STREAM_IF__DepSet_ha42e0069__0.cpp VTB__pch.h \
+ VTB_AXI_STREAM_IF.h

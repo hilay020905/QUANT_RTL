@@ -1,0 +1,3 @@
+VTB_PRIORITY_ENCODER__DepSet_ha990df76__0.o: \
+ VTB_PRIORITY_ENCODER__DepSet_ha990df76__0.cpp VTB__pch.h \
+ VTB_PRIORITY_ENCODER.h VTB__Syms.h

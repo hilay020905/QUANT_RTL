@@ -1,0 +1,3 @@
+VTB_SYNC_FIFO__Wcc_D20__DepSet_hdf916d03__0__Slow.o: \
+ VTB_SYNC_FIFO__Wcc_D20__DepSet_hdf916d03__0__Slow.cpp VTB__pch.h \
+ VTB_SYNC_FIFO__Wcc_D20.h

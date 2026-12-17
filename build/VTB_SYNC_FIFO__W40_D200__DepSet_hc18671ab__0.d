@@ -1,0 +1,3 @@
+VTB_SYNC_FIFO__W40_D200__DepSet_hc18671ab__0.o: \
+ VTB_SYNC_FIFO__W40_D200__DepSet_hc18671ab__0.cpp VTB__pch.h \
+ VTB_SYNC_FIFO__W40_D200.h

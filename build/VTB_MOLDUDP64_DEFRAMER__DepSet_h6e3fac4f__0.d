@@ -1,0 +1,3 @@
+VTB_MOLDUDP64_DEFRAMER__DepSet_h6e3fac4f__0.o: \
+ VTB_MOLDUDP64_DEFRAMER__DepSet_h6e3fac4f__0.cpp VTB__pch.h \
+ VTB_MOLDUDP64_DEFRAMER.h VTB__Syms.h
