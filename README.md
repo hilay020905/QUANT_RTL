@@ -39,7 +39,7 @@ A complete, synthesizable low-latency trading datapath written in SystemVerilog 
 ## Architecture
 
 <img src="IMAGES/8.png" alt="Detailed QUANT_RTL architecture: ingress, MoldUDP64 recovery, ITCH decode, L3/L2/L1 order book, strategy, risk, OUCH/SoupBinTCP egress, DMA capture/replay and AXI4-Lite control plane">
-<br>Figure 1. Detailed architecture. Boxes are colour-coded by clock domain. Numbered badges follow the main datapath; R marks the recovery path, D the capture/replay path and K the control plane. C / S tags show which blocks read configuration from, or report status to, the CSR block.
+<br>Figure 1. QUANT RTL architecture.
 
 
 ### Reading the figure
