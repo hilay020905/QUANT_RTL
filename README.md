@@ -88,12 +88,10 @@ A synthesizable **low-latency trading datapath in SystemVerilog** for the **Zynq
 
 ### Elaborated design views
 
-<table>
-<tr>
 <td align="center" width="56%"><img src="IMAGES/7.png" alt="<b>Figure 2.</b> Dataflow schematic" width="100%"><br><sub><b>Figure 2.</b> Dataflow schematic</sub></td>
 <td align="center" width="44%"><img src="IMAGES/6.png" alt="<b>Figure 3.</b> Netlist (56 cells, 402 I/O, 5750 nets)" width="100%"><br><sub><b>Figure 3.</b> Netlist (56 cells, 402 I/O, 5750 nets)</sub></td>
-</tr>
-</table>
+
+
 
 ---
 
