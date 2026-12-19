@@ -206,9 +206,7 @@ Target: **XCZU7EV-FFVC1156-2-E**, **Vivado 2024.2**.
 
 Estimated on-chip power ≈ **1.17 W** (0.577 W dynamic, 0.595 W static).
 
-<table>
-<tr>
+
 <td align="center" width="36%"><img src="IMAGES/4.png" alt="On-chip power breakdown" width="100%"><br><sub>On-chip power breakdown</sub></td>
 <td align="center" width="64%"><img src="IMAGES/5.png" alt="Placed design on XCZU7EV" width="100%"><br><sub>Placed design on XCZU7EV</sub></td>
-</tr>
-</table>
+
