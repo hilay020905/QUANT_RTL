@@ -199,14 +199,13 @@ Target: **XCZU7EV-FFVC1156-2-E**, **Vivado 2024.2**.
 <tr>
 <td align="center" width="48%"><img src="IMAGES/1.png" alt="Utilization graph" width="100%"><br><sub>Utilization graph</sub></td>
 <td align="center" width="52%"><img src="IMAGES/2.png" alt="Utilization table" width="100%"><br><sub>Utilization table</sub></td>
+<td align="center" width="36%"><img src="IMAGES/4.png" alt="On-chip power breakdown" width="100%"><br><sub>On-chip power breakdown</sub></td>
 </tr>
 </table>
 
-### Power and placement
-
 Estimated on-chip power ≈ **1.17 W** (0.577 W dynamic, 0.595 W static).
 
+### Placement
 
-<td align="center" width="36%"><img src="IMAGES/4.png" alt="On-chip power breakdown" width="100%"><br><sub>On-chip power breakdown</sub></td>
 <td align="center" width="64%"><img src="IMAGES/5.png" alt="Placed design on XCZU7EV" width="100%"><br><sub>Placed design on XCZU7EV</sub></td>
 
